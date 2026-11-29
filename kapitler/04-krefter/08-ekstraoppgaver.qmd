@@ -5,6 +5,8 @@ undertema: oppgaver
 aliases: ["07-ekstraoppgaver.html", "10-ekstraoppgaver.html", "/forkurs/04-krefter/06-ekstraoppgaver.html", "06-ekstraoppgaver.html", "09-ekstraoppgaver.html"]
 ---
 
+<!-- tillegg: Claude: notasjon (mellomrom mellom tall og enhet, 3.2e2 → standardform; løsningsrester uten blokk i to oppgaver gjort om til fasit, så :::-nivåene går opp) -->
+
 :::: {.oppgaver}
 
 Oppgavene her kombinerer stoff fra flere delkapitler. Følger du en løype, ser du bare oppgavene du har gått gjennom stoffet til.
@@ -21,10 +23,8 @@ b)  Tyngdekraften og normalkraften på boka er like store og motsatt rettet. Er 
 c)  Hva er motkraften til tyngdekraften på boka? Hva er motkraften til normalkraften på boka?
 
 
-**b)** Nei. Selv om $\vec G$ og $\vec N$ er like store og motsatt rettet, er de **ikke** et kraft-motkraft-par. Grunnen er at et kraft-motkraft-par (Newtons 3. lov) alltid virker på *to forskjellige* legemer, mens $\vec G$ og $\vec N$ begge virker på *samme* legeme – boka (se *Normalkraft*, tankeboksen).
-
-**c)** Motkraften til tyngdekraften $\vec G$ (jordas tiltrekning på boka) er boka sin tiltrekning på jorda – en kraft med samme størrelse $G$, rettet oppover, som virker *på jorda*. Motkraften til normalkraften $\vec N$ (bordets kraft på boka) er boka sin kraft *på bordet* – en kraft med samme størrelse $N$, rettet nedover, som virker *på bordet* (boka presser ned på bordet med samme kraft som bordet presser opp på boka).
-
+::: {.fasit}
+b) Nei, de virker på samme legeme · c) bokas tiltrekning på jorda · bokas kraft på bordet
 :::
 
 :::
@@ -32,7 +32,7 @@ c)  Hva er motkraften til tyngdekraften på boka? Hva er motkraften til normalkr
 ::: {.oppgave tittel="Kloss på skråplan med friksjon" krever="newtons-lover/krefter-i-planet, newtons-lover/friksjon-fjaer-snorer"}
 [Kloss på skråplan med friksjon]{.oppg-tittel}
 
-En kloss med masse $m = 5.0\,\mathrm{kg}$ glir nedover et skråplan med helningsvinkel $\theta = 30^\circ$. Den kinetiske friksjonskoeffisienten er $\mu_k = 0.20$.
+En kloss med masse $m = 5.0\ \mathrm{kg}$ glir nedover et skråplan med helningsvinkel $\theta = 30^\circ$. Den kinetiske friksjonskoeffisienten er $\mu_k = 0.20$.
 
 a)  Tegn kreftene på klossen og dekomponer tyngdekraften langs og vinkelrett på skråplanet.
 
@@ -43,7 +43,7 @@ c)  Finn friksjonskraften $R$.
 d)  Finn akselerasjonen til klossen.
 
 ::: {.fasit}
-b) $42\,\mathrm{N}$ · c) $8.5\,\mathrm{N}$ · d) $3.2\,\mathrm{m}\,\mathrm{s}^{-2}$
+b) $42\ \mathrm{N}$ · c) $8.5\ \mathrm{N}$ · d) $3.2\ \mathrm{m}\,\mathrm{s}^{-2}$
 :::
 
 :::
@@ -51,7 +51,7 @@ b) $42\,\mathrm{N}$ · c) $8.5\,\mathrm{N}$ · d) $3.2\,\mathrm{m}\,\mathrm{s}^{
 ::: {.oppgave tittel="Bil over en bakketopp" krever="newtons-lover/newtons-lover, sirkelbevegelse/sirkel-krefter"}
 [Bil over en bakketopp]{.oppg-tittel}
 
-En bil med masse $m = 1000\,\mathrm{kg}$ kjører over en bakketopp. Bakketoppen kan tilnærmes med en sirkelbue med radius $r = 40\,\mathrm{m}$. Bilen har fart $v = 15\,\mathrm{m}\,\mathrm{s}^{-1}$ på toppen.
+En bil med masse $m = 1000\ \mathrm{kg}$ kjører over en bakketopp. Bakketoppen kan tilnærmes med en sirkelbue med radius $r = 40\ \mathrm{m}$. Bilen har fart $v = 15\ \mathrm{m}\,\mathrm{s}^{-1}$ på toppen.
 
 a)  Tegn kreftene på bilen på toppen av bakken. Hvilken vei peker kraftsummen?
 
@@ -60,16 +60,8 @@ b)  Finn normalkraften fra veien på bilen.
 c)  Hvor fort kan bilen kjøre over toppen før den mister kontakten med veien?
 
 
-Siden bilen følger en sirkelbane, må kraftsummen inn mot sentrum (nedover) være $mv^2/r$.
-
-**2.–4. Lov, koordinatsystem og dekomponering:** Vi velger positiv retning nedover (inn mot sentrum). Newtons 2. lov gir $$\sum F = m\mathrm{g} - N = \frac{mv^2}{r}$$ (motsatt fortegn på $N$ sammenliknet med toppen av loopen i figuren, fordi normalkraften her peker *bort* fra sentrum i stedet for *inn* mot det).
-
-**5. Løs:**
-
-**b)** Normalkraften: $$N = m\left(\mathrm{g} - \frac{v^2}{r}\right) = 1000\,\mathrm{kg}\cdot\left(9.81\,\mathrm{m}\,\mathrm{s}^{-2} - \frac{(15\,\mathrm{m}\,\mathrm{s}^{-1})^2}{40\,\mathrm{m}}\right) = 4190\,\mathrm{N} \approx \underline{\underline{4.2\cdot 10^{3}\,\mathrm{N}}}$$
-
-**c)** Bilen mister kontakten med veien når $N=0$: $$m\mathrm{g} = \frac{mv_\text{maks}^2}{r} \quad\Rightarrow\quad v_\text{maks} = \sqrt{\mathrm{g}r} = \sqrt{9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot40\,\mathrm{m}} = 19.8\,\mathrm{m}\,\mathrm{s}^{-1} \approx \underline{\underline{2.0\cdot 10^{1}\,\mathrm{m}\,\mathrm{s}^{-1}}}$$ Kjører bilen fortere enn dette, letter den fra veibanen akkurat på toppen av bakken.
-
+::: {.fasit}
+b) $4.2\cdot 10^{3}\ \mathrm{N}$ · c) $2.0\cdot 10^{1}\ \mathrm{m}\,\mathrm{s}^{-1}$
 :::
 
 :::
@@ -77,7 +69,7 @@ Siden bilen følger en sirkelbane, må kraftsummen inn mot sentrum (nedover) væ
 ::: {.oppgave tittel="Spark på en fotball" krever="bevegelsesmengde/kraftstot"}
 [Spark på en fotball]{.oppg-tittel}
 
-En fotball med masse $m = 0.45\,\mathrm{kg}$ ligger i ro og blir sparket. Etter sparket har ballen fart $25\,\mathrm{m}\,\mathrm{s}^{-1}$. Foten er i kontakt med ballen i $\Delta t = 8.0\,\mathrm{ms}$.
+En fotball med masse $m = 0.45\ \mathrm{kg}$ ligger i ro og blir sparket. Etter sparket har ballen fart $25\ \mathrm{m}\,\mathrm{s}^{-1}$. Foten er i kontakt med ballen i $\Delta t = 8.0\ \mathrm{ms}$.
 
 a)  Finn endringen i bevegelsesmengden til ballen.
 
@@ -86,7 +78,7 @@ b)  Finn den gjennomsnittlige kraften fra foten på ballen.
 c)  Hvor stor er denne kraften sammenliknet med tyngdekraften på ballen?
 
 ::: {.fasit}
-a) $11\,\mathrm{kg}\,\mathrm{m}\,\mathrm{s}^{-1}$ · b) $1.4\cdot 10^{3}\,\mathrm{N}$ · c) $3.2e2$
+a) $11\ \mathrm{kg}\,\mathrm{m}\,\mathrm{s}^{-1}$ · b) $1.4\cdot 10^{3}\ \mathrm{N}$ · c) $3.2\cdot 10^{2}$ ganger så stor
 :::
 
 :::

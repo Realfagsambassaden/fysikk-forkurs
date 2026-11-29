@@ -45,7 +45,7 @@ Følgende eksempel viser algoritmen i bruk for et enkelt likevektsproblem i én 
 ::: {.eksempel}
 [Eksempel: Kloss hengende i fjær]{.eks-tittel}
 
-En kloss med masse $m = 500\,\mathrm{g}$ festes til en vertikal spiralfjær som er festet i taket. I ro strekkes fjæra $x = 4.0\,\mathrm{cm}$ ut fra likevektsposisjonen. Bestem fjærkonstanten $k$.
+En kloss med masse $m = 500\ \mathrm{g}$ festes til en vertikal spiralfjær som er festet i taket. I ro strekkes fjæra $x = 4.0\ \mathrm{cm}$ ut fra likevektsposisjonen. Bestem fjærkonstanten $k$.
 
 :::
 
@@ -60,8 +60,8 @@ En kloss med masse $m = 500\,\mathrm{g}$ festes til en vertikal spiralfjær som 
 **4. Dekomponér i $y$-retning:** $$\sum F_y = F - G = 0 \implies kx = m\mathrm{g}$$
 
 **5. Løs for $k$:** $$k = \frac{m\mathrm{g}}{x}
-    = \frac{0.500\,\mathrm{kg} \cdot 9.81\,\mathrm{m}\,\mathrm{s}^{-2}}{0.040\,\mathrm{m}}
-    = 123\,\mathrm{N}\,\mathrm{m}^{-1} \approx \underline{\underline{1.2\cdot 10^{2}\,\mathrm{N}\,\mathrm{m}^{-1}}}$$
+    = \frac{0.500\ \mathrm{kg} \cdot 9.81\ \mathrm{m}\,\mathrm{s}^{-2}}{0.040\ \mathrm{m}}
+    = 123\ \mathrm{N}\,\mathrm{m}^{-1} \approx \underline{\underline{1.2\cdot 10^{2}\ \mathrm{N}\,\mathrm{m}^{-1}}}$$
 
 :::
 
@@ -78,7 +78,7 @@ En slede (med Dashman) holdes i ro på et friksjonsfritt skråplan ($\theta=30°
 ::: {.eksempel}
 [Eksempel: Slede i skråplan holdt av fjær]{.eks-tittel}
 
-En slede med Dashman, med samlet masse $m$, ligger i ro på et friksjonsfritt skråplan med helningsvinkel $\theta = 30°$ (se figuren). Sleden er festet til en fjær med fjærkonstant $k = 180\,\mathrm{N}\,\mathrm{m}^{-1}$, som er strukket en lengde $x = 12\,\mathrm{cm}$ fra likevekt.
+En slede med Dashman, med samlet masse $m$, ligger i ro på et friksjonsfritt skråplan med helningsvinkel $\theta = 30°$ (se figuren). Sleden er festet til en fjær med fjærkonstant $k = 180\ \mathrm{N}\,\mathrm{m}^{-1}$, som er strukket en lengde $x = 12\ \mathrm{cm}$ fra likevekt.
 
 a)  Tegn inn kreftene som virker på sleden.
 
@@ -102,18 +102,18 @@ c)  Finn massen $m$ til sleden (med Dashman).
 
 **Dekomponér langs skråplanet ($x$-retning):** $$\sum F_x = F_k - m\mathrm{g}\sin\theta = 0$$
 
-**b) Fjærkrafta:** $$F_k = kx = 180\,\mathrm{N}\,\mathrm{m}^{-1}\cdot0.12\,\mathrm{m} = 21.6\,\mathrm{N} \approx \underline{\underline{22\,\mathrm{N}}}$$
+**b) Fjærkrafta:** $$F_k = kx = 180\ \mathrm{N}\,\mathrm{m}^{-1}\cdot0.12\ \mathrm{m} = 21.6\ \mathrm{N} \approx \underline{\underline{22\ \mathrm{N}}}$$
 
 **c) Massen:** Fra dekomponeringen over har vi $F_k = m\mathrm{g}\sin\theta$, slik at $$m = \frac{F_k}{\mathrm{g}\sin\theta}
-    = \frac{21.6\,\mathrm{N}}{9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot\sin 30°}
-    = \underline{\underline{4.4\,\mathrm{kg}}}$$
+    = \frac{21.6\ \mathrm{N}}{9.81\ \mathrm{m}\,\mathrm{s}^{-2}\cdot\sin 30°}
+    = \underline{\underline{4.4\ \mathrm{kg}}}$$
 
 :::
 
 ::: {.oppgave tittel="Kjelke med skrå trekkraft"}
 [Kjelke med skrå trekkraft]{.oppg-tittel}
 
-En kjelke med masse $m = 15\,\mathrm{kg}$ dras langs et flatt, snødekket underlag. Trekkraften $\vec{F} = 50\,\mathrm{N}$ er rettet i vinkel $\theta = 30°$ over horisontal (se figur). Den kinetiske friksjonskoeffisienten er $\mu_k = 0.20$.
+En kjelke med masse $m = 15\ \mathrm{kg}$ dras langs et flatt, snødekket underlag. Trekkraften $\vec{F} = 50\ \mathrm{N}$ er rettet i vinkel $\theta = 30°$ over horisontal (se figur). Den kinetiske friksjonskoeffisienten er $\mu_k = 0.20$.
 
 a)  Finn normalkraften $N$. (Husk at $\vec{F}$ har en vertikal komponent som påvirker $N$.)
 
@@ -122,7 +122,7 @@ b)  Finn friksjonskraften $R$.
 c)  Finn kjelkens akselerasjon.
 
 ::: {.fasit}
-a) $1.2\cdot 10^{2}\,\mathrm{N}$ · b) $24\,\mathrm{N}$ · c) $1.3\,\mathrm{m}\,\mathrm{s}^{-2}$
+a) $1.2\cdot 10^{2}\ \mathrm{N}$ · b) $24\ \mathrm{N}$ · c) $1.3\ \mathrm{m}\,\mathrm{s}^{-2}$
 :::
 
 :::
@@ -197,7 +197,7 @@ a)  Ved hvilken helningsvinkel $\theta_c$ begynner bussen å skli nedover?
 b)  Hva blir akselerasjonen til bussen idet den begynner å skli?
 
 ::: {.fasit}
-a) $35^\circ$ · b) $1.6\,\mathrm{m}\,\mathrm{s}^{-2}$
+a) $35^\circ$ · b) $1.6\ \mathrm{m}\,\mathrm{s}^{-2}$
 :::
 
 :::
@@ -211,7 +211,7 @@ I neste eksempel kombinerer vi fjærkraft og friksjon på et skråplan. Koordina
 ::: {.eksempel}
 [Eksempel: Kloss på skråplan — fjær og friksjon]{.eks-tittel}
 
-En kloss med masse $m = 2.0\,\mathrm{kg}$ ligger på et skråplan med helningsvinkel $\theta = 30°$. En fjær langs planet er festet mellom klossen og en vegg i bunnen av bakken, og er komprimert $x = 3.0\,\mathrm{cm}$. Klossen er akkurat på grensen til å gli nedover, og den statiske friksjonskoeffisienten er $\mu_s = 0.20$. Finn fjærkonstanten $k$.
+En kloss med masse $m = 2.0\ \mathrm{kg}$ ligger på et skråplan med helningsvinkel $\theta = 30°$. En fjær langs planet er festet mellom klossen og en vegg i bunnen av bakken, og er komprimert $x = 3.0\ \mathrm{cm}$. Klossen er akkurat på grensen til å gli nedover, og den statiske friksjonskoeffisienten er $\mu_s = 0.20$. Finn fjærkonstanten $k$.
 
 :::
 
@@ -229,15 +229,15 @@ En kloss med masse $m = 2.0\,\mathrm{kg}$ ligger på et skråplan med helningsvi
 \end{aligned}$$
 
 **5. Løs:** Sett inn $R = \mu_s N = \mu_s m\mathrm{g}\cos\theta$: $$kx = m\mathrm{g}\sin\theta - \mu_s m\mathrm{g}\cos\theta = m\mathrm{g}(\sin\theta - \mu_s\cos\theta)$$ $$k = \frac{m\mathrm{g}(\sin\theta - \mu_s\cos\theta)}{x}
-    = \frac{2.0\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}(\sin 30° - 0.20\cdot\cos 30°)}{0.030\,\mathrm{m}}
-    = 214\,\mathrm{N}\,\mathrm{m}^{-1} \approx \underline{\underline{2.1\cdot 10^{2}\,\mathrm{N}\,\mathrm{m}^{-1}}}$$
+    = \frac{2.0\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}(\sin 30° - 0.20\cdot\cos 30°)}{0.030\ \mathrm{m}}
+    = 214\ \mathrm{N}\,\mathrm{m}^{-1} \approx \underline{\underline{2.1\cdot 10^{2}\ \mathrm{N}\,\mathrm{m}^{-1}}}$$
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Kloss på skråplan]{.eks-tittel}
 
-En kloss med masse $m = 3.0\,\mathrm{kg}$ beveger seg nedover et skråplan med helningsvinkel $\theta = 25°$, med akselerasjon $a = 3.0\,\mathrm{m}\,\mathrm{s}^{-2}$ (se figuren).
+En kloss med masse $m = 3.0\ \mathrm{kg}$ beveger seg nedover et skråplan med helningsvinkel $\theta = 25°$, med akselerasjon $a = 3.0\ \mathrm{m}\,\mathrm{s}^{-2}$ (se figuren).
 
 a)  Finn friksjonskrafta $R$ som virker på klossen.
 
@@ -261,12 +261,12 @@ b)  Finn normalkraften $N$.
 **5. Løs:**
 
 **a)** Fra $x$-likningen: $$R = G\sin\theta - ma = m(\mathrm{g}\sin\theta - a)
-    = 3.0\,\mathrm{kg}\left(9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot\sin 25° - 3.0\,\mathrm{m}\,\mathrm{s}^{-2}\right)
-    = \underline{\underline{3.4\,\mathrm{N}}}$$ Positivt fortegn betyr at friksjonen peker oppover langs planet (motsatt av bevegelsesretningen), som forventet.
+    = 3.0\ \mathrm{kg}\left(9.81\ \mathrm{m}\,\mathrm{s}^{-2}\cdot\sin 25° - 3.0\ \mathrm{m}\,\mathrm{s}^{-2}\right)
+    = \underline{\underline{3.4\ \mathrm{N}}}$$ Positivt fortegn betyr at friksjonen peker oppover langs planet (motsatt av bevegelsesretningen), som forventet.
 
 **b)** Fra $y$-likningen: $$N = G\cos\theta = m\mathrm{g}\cos\theta
-    = 3.0\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot\cos 25°
-    = 26.7\,\mathrm{N} \approx \underline{\underline{27\,\mathrm{N}}}$$
+    = 3.0\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}\cdot\cos 25°
+    = 26.7\ \mathrm{N} \approx \underline{\underline{27\ \mathrm{N}}}$$
 
 :::
 

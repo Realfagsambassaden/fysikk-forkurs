@@ -22,6 +22,6 @@ Så langt har vi tatt bevegelse for gitt, og studert hvordan legemer beveger seg
 
 1.  “May the force be with you!´´ Takk, men... hva er egentlig en kraft (“force” på engelsk)?
 
-2.  Hvorfor er det verre å krasje med en buss som kjører i 5 km/t enn en flue som flyr i 5 km/t?
+2.  Hvorfor er det verre å krasje med en buss som kjører i 5 km/h enn en flue som flyr i 5 km/h?
 
 :::

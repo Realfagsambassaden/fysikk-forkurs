@@ -160,7 +160,8 @@ a) Regn ut arbeidet for buen i eksempelet med begge rektangelmetodene.
 b) Sammenlikn med trapesmetoden. Hvordan henger de tre svarene sammen?
 
 ::: {.fasit}
-$44.0\ \mathrm{J}$ · $61.8\ \mathrm{J}$
+$44\ \mathrm{J}$ · $62\ \mathrm{J}$
+<!-- tillegg: Claude: notasjon (gjeldende siffer, 44.0/61.8 → 44/62 J) -->
 :::
 :::
 
