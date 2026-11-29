@@ -117,7 +117,7 @@ plt.axis("equal"); plt.ylim(bottom=0); plt.legend(); plt.grid(); plt.show()
 ```
 
 <!-- tillegg: Claude -->
-Uten luftmotstand gir programmet kastlengden $59.9\ \mathrm{m}$, som stemmer med formelen $v_0^2\sin(2\alpha)/\mathrm{g}$. Med luftmotstand blir kastlengden bare $38.7\ \mathrm{m}$, og banen er ikke lenger symmetrisk: Ballen går slakt opp og brattere ned, fordi den har mistet mye av den vannrette farten når den er på vei ned.
+Uten luftmotstand gir programmet kastlengden $59.9\ \mathrm{m}$, som stemmer med formelen $v_0^2\sin(2\alpha)/\mathrm{g}$. Med luftmotstand blir kastlengden bare $39\ \mathrm{m}$<!-- tillegg: Claude: notasjon (gjeldende siffer, 38.7 → 39 m) -->, og banen er ikke lenger symmetrisk: Ballen går slakt opp og brattere ned, fordi den har mistet mye av den vannrette farten når den er på vei ned.
 
 ::: {.callout-tip title="Til ettertanke"}
 Uten luftmotstand gir $45^\circ$ lengst kast. Hvorfor er den beste vinkelen lavere når luftmotstanden er med? (Hint: En høy bane bruker lang tid i lufta, og hele tiden bremser lufta den vannrette farten.)

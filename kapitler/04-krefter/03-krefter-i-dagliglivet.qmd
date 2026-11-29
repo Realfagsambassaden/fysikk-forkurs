@@ -40,37 +40,37 @@ Figuren viser en fjær som er presset sammen. Vi definerer positiv $x$-retning m
 ::: {.eksempel}
 [Eksempel: Komprimert fjær]{.eks-tittel}
 
-En spiralfjær har fjærkonstant $k = 250\,\mathrm{N}\,\mathrm{m}^{-1}$. Den trykkes $6.0\,\mathrm{cm}$ sammen fra likevektsposisjonen. Hva er størrelsen på fjærkraften?
+En spiralfjær har fjærkonstant $k = 250\ \mathrm{N}\,\mathrm{m}^{-1}$. Den trykkes $6.0\ \mathrm{cm}$ sammen fra likevektsposisjonen. Hva er størrelsen på fjærkraften?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Avviket fra likevekt er $x = 6.0\,\mathrm{cm} = 0.060\,\mathrm{m}$. Hookes lov gir størrelsen på kraften: $$F = k \cdot |x| = 250\,\mathrm{N}\,\mathrm{m}^{-1} \cdot 0.060\,\mathrm{m}
-    = \underline{\underline{15\,\mathrm{N}}}$$ Kraften peker vekk fra veggen — tilbake mot likevektsposisjonen.
+Avviket fra likevekt er $x = 6.0\ \mathrm{cm} = 0.060\ \mathrm{m}$. Hookes lov gir størrelsen på kraften: $$F = k \cdot |x| = 250\ \mathrm{N}\,\mathrm{m}^{-1} \cdot 0.060\ \mathrm{m}
+    = \underline{\underline{15\ \mathrm{N}}}$$ Kraften peker vekk fra veggen — tilbake mot likevektsposisjonen.
 
 :::
 
 ::: {.oppgave tittel="Finn fjærkonstanten"}
 [Finn fjærkonstanten]{.oppg-tittel}
 
-Du fester et lodd til en vertikal fjær og måler at fjæra strekkes $12\,\mathrm{cm}$ når loddet har masse $m = 250\,\mathrm{g}$.
+Du fester et lodd til en vertikal fjær og måler at fjæra strekkes $12\ \mathrm{cm}$ når loddet har masse $m = 250\ \mathrm{g}$.
 
 a)  Hva er fjærkonstanten $k$? (Hint: når fjæra er i ro, er fjærkraften lik tyngdekraften på loddet.)
 
-b)  Hvor mye strekkes fjæra om du bytter til et lodd med masse $m = 400\,\mathrm{g}$?
+b)  Hvor mye strekkes fjæra om du bytter til et lodd med masse $m = 400\ \mathrm{g}$?
 
 ::: {.fasit}
-a) $20\,\mathrm{N}\,\mathrm{m}^{-1}$ · b) $0.19\,\mathrm{m}$ · b) $19\,\mathrm{cm}$
+a) $20\ \mathrm{N}\,\mathrm{m}^{-1}$ · b) $0.19\ \mathrm{m}$ · b) $19\ \mathrm{cm}$
 :::
 
 :::
 
 ## Tyngdekraft
 
-Tyngdekraften $\vec{G}$ er kraften jorda trekker et legeme mot sitt sentrum med. Størrelsen avhenger av legemets masse $m$ og hvor langt unna jordas sentrum vi er. Men på jordoverflaten viser det seg at tyngdekraften er $$\vec{G} = m\vec{\mathrm{g}},$$ hvor $\mathrm{g}\approx 9.81\,\mathrm{m}\,\mathrm{s}^{-2}$. Vi ser altså at tyngdekraften er proporsjonal med massen $m$. Dette er spesielt. For se nå for deg et legeme som faller mot jorda, kun under påvirkning av tyngdekraften. Da gir Newtons andre lov at $$\begin{aligned}
+Tyngdekraften $\vec{G}$ er kraften jorda trekker et legeme mot sitt sentrum med. Størrelsen avhenger av legemets masse $m$ og hvor langt unna jordas sentrum vi er. Men på jordoverflaten viser det seg at tyngdekraften er $$\vec{G} = m\vec{\mathrm{g}},$$ hvor $\mathrm{g}\approx 9.81\ \mathrm{m}\,\mathrm{s}^{-2}$. Vi ser altså at tyngdekraften er proporsjonal med massen $m$. Dette er spesielt. For se nå for deg et legeme som faller mot jorda, kun under påvirkning av tyngdekraften. Da gir Newtons andre lov at $$\begin{aligned}
 \sum F=ma\quad\rightarrow m\mathrm{g}=ma\\
-a=\mathrm{g}=9.81\,\mathrm{m}\,\mathrm{s}^{-2}.
+a=\mathrm{g}=9.81\ \mathrm{m}\,\mathrm{s}^{-2}.
 \end{aligned}$$ Tyngdekraften trekker altså alle legemer mot bakken med samme akselerasjon. Dette kalles **fritt fall.**
 
 :::: figure
@@ -81,35 +81,35 @@ Dash-Line påvirkes av en kraft med størrelse $G=m\mathrm{g}$ fra jorda. Dashma
 :::
 ::::
 
-På overflaten av månen ville tyngdens akselerasjon vært en annen. Der har vi nemlig $\mathrm{g}_\text{måne} \approx 1.62\,\mathrm{m}\,\mathrm{s}^{-2}$ — omtrent $\frac{1}{6}$ av jordas. Merk at *massen* $m$ er den samme uansett hvor du befinner deg, mens *tyngdekraften* $G$ varierer med stedet.
+På overflaten av månen ville tyngdens akselerasjon vært en annen. Der har vi nemlig $\mathrm{g}_\text{måne} \approx 1.62\ \mathrm{m}\,\mathrm{s}^{-2}$ — omtrent $\frac{1}{6}$ av jordas. Merk at *massen* $m$ er den samme uansett hvor du befinner deg, mens *tyngdekraften* $G$ varierer med stedet.
 
 ::: {.eksempel}
 [Eksempel: Tyngdekraft på jordoverflaten]{.eks-tittel}
 
-Sofie har masse $m = 60\,\mathrm{kg}$. Hva er tyngdekraften som virker på henne på jordoverflaten?
+Sofie har masse $m = 60\ \mathrm{kg}$. Hva er tyngdekraften som virker på henne på jordoverflaten?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Vi bruker definisjonen av tyngdekraft med $\mathrm{g} = 9.81\,\mathrm{m}\,\mathrm{s}^{-2}$: $$G = m \cdot \mathrm{g} = 60\,\mathrm{kg} \cdot 9.81\,\mathrm{m}\,\mathrm{s}^{-2}
-    = 588.6\,\mathrm{N} \approx \underline{\underline{5.9\cdot 10^{2}\,\mathrm{N}}}$$
+Vi bruker definisjonen av tyngdekraft med $\mathrm{g} = 9.81\ \mathrm{m}\,\mathrm{s}^{-2}$: $$G = m \cdot \mathrm{g} = 60\ \mathrm{kg} \cdot 9.81\ \mathrm{m}\,\mathrm{s}^{-2}
+    = 588.6\ \mathrm{N} \approx \underline{\underline{5.9\cdot 10^{2}\ \mathrm{N}}}$$
 
 :::
 
 ::: {.oppgave tittel="Tyngdekraft på jord og måne"}
 [Tyngdekraft på jord og måne]{.oppg-tittel}
 
-Ola har masse $m = 75\,\mathrm{kg}$.
+Ola har masse $m = 75\ \mathrm{kg}$.
 
-a)  Finn tyngdekraften på Ola på jordoverflaten ($\mathrm{g} = 9.81\,\mathrm{m}\,\mathrm{s}^{-2}$).
+a)  Finn tyngdekraften på Ola på jordoverflaten ($\mathrm{g} = 9.81\ \mathrm{m}\,\mathrm{s}^{-2}$).
 
-b)  Finn tyngdekraften på Ola på månens overflate ($\mathrm{g}_\text{måne} = 1.62\,\mathrm{m}\,\mathrm{s}^{-2}$).
+b)  Finn tyngdekraften på Ola på månens overflate ($\mathrm{g}_\text{måne} = 1.62\ \mathrm{m}\,\mathrm{s}^{-2}$).
 
 c)  Hva er Olas masse på månen? Forklar svaret.
 
 ::: {.fasit}
-a) $7.4\cdot 10^{2}\,\mathrm{N}$ · b) $1.2\cdot 10^{2}\,\mathrm{N}$ · c) $m=75\,\mathrm{kg}$
+a) $7.4\cdot 10^{2}\ \mathrm{N}$ · b) $1.2\cdot 10^{2}\ \mathrm{N}$ · c) $m=75\ \mathrm{kg}$
 :::
 
 :::
@@ -143,14 +143,14 @@ Normalkraften $\vec{N}$ er den delen av underlagskraften som virker *vinkelrett*
 ::: {.eksempel}
 [Eksempel: Person i ro på flatt underlag]{.eks-tittel}
 
-Ola har masse $m = 80\,\mathrm{kg}$ og står i ro på et flatt gulv. Hva er normalkraften som gulvet utøver på Ola?
+Ola har masse $m = 80\ \mathrm{kg}$ og står i ro på et flatt gulv. Hva er normalkraften som gulvet utøver på Ola?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Siden Ola er i ro, er summen av krefter i vertikal retning null (Newtons 2. lov med $a = 0$): $$\sum F_y = N - G = 0 \implies N = G = m \cdot \mathrm{g}$$ $$N = 80\,\mathrm{kg} \cdot 9.81\,\mathrm{m}\,\mathrm{s}^{-2}
-    = 784.8\,\mathrm{N} \approx \underline{\underline{7.8\cdot 10^{2}\,\mathrm{N}}}$$ Gulvet skyver Ola opp med nøyaktig like stor kraft som tyngdekraften trekker Ola ned — dette er et eksempel på Newtons 3. lov i praksis.
+Siden Ola er i ro, er summen av krefter i vertikal retning null (Newtons 2. lov med $a = 0$): $$\sum F_y = N - G = 0 \implies N = G = m \cdot \mathrm{g}$$ $$N = 80\ \mathrm{kg} \cdot 9.81\ \mathrm{m}\,\mathrm{s}^{-2}
+    = 784.8\ \mathrm{N} \approx \underline{\underline{7.8\cdot 10^{2}\ \mathrm{N}}}$$ Gulvet skyver Ola opp med nøyaktig like stor kraft som tyngdekraften trekker Ola ned — dette er et eksempel på Newtons 3. lov i praksis.
 
 :::
 
@@ -173,29 +173,29 @@ Hva er motkreftene til $\vec{N}$ og $\vec{G}$ i eksemplet over? På hvilke legem
 ::: {.eksempel}
 [Eksempel: Normalkraft i akselererende heis]{.eks-tittel}
 
-Kari har masse $m = 70\,\mathrm{kg}$ og står i en heis. Heisen akselererer oppover med $a = 2.0\,\mathrm{m}\,\mathrm{s}^{-2}$. Hva er normalkraften $\vec{N}$ som gulvet utøver på Kari?
+Kari har masse $m = 70\ \mathrm{kg}$ og står i en heis. Heisen akselererer oppover med $a = 2.0\ \mathrm{m}\,\mathrm{s}^{-2}$. Hva er normalkraften $\vec{N}$ som gulvet utøver på Kari?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
 Vi tegner inn kreftene på Kari: tyngdekraften $\vec{G}$ peker ned og normalkraften $\vec{N}$ peker opp. Kari akselererer oppover, så vi velger oppover som positiv retning. Newtons 2. lov gir $$\sum F_y = N - G = ma$$ $$N = G + ma = m(\mathrm{g} + a)
-    = 70\,\mathrm{kg} \cdot (9.81\,\mathrm{m}\,\mathrm{s}^{-2} + 2.0\,\mathrm{m}\,\mathrm{s}^{-2})
-    = 827\,\mathrm{N} \approx \underline{\underline{8.3\cdot 10^{2}\,\mathrm{N}}}$$ Til sammenligning er tyngdekraften på Kari $G = 70\,\mathrm{kg} \cdot 9.81\,\mathrm{m}\,\mathrm{s}^{-2} \approx 687\,\mathrm{N}$. Normalkraften er altså større enn tyngdekraften når heisen akselererer oppover — Kari føler seg tyngre enn til vanlig.
+    = 70\ \mathrm{kg} \cdot (9.81\ \mathrm{m}\,\mathrm{s}^{-2} + 2.0\ \mathrm{m}\,\mathrm{s}^{-2})
+    = 827\ \mathrm{N} \approx \underline{\underline{8.3\cdot 10^{2}\ \mathrm{N}}}$$ Til sammenligning er tyngdekraften på Kari $G = 70\ \mathrm{kg} \cdot 9.81\ \mathrm{m}\,\mathrm{s}^{-2} \approx 687\ \mathrm{N}$. Normalkraften er altså større enn tyngdekraften når heisen akselererer oppover — Kari føler seg tyngre enn til vanlig.
 
 :::
 
 ::: {.oppgave tittel="Normalkraft i heis — ulike situasjoner"}
 [Normalkraft i heis — ulike situasjoner]{.oppg-tittel}
 
-Ola har masse $m = 80\,\mathrm{kg}$ og er i en heis. Finn normalkraften $N$ i følgende tilfeller:
+Ola har masse $m = 80\ \mathrm{kg}$ og er i en heis. Finn normalkraften $N$ i følgende tilfeller:
 
-a)  Heisen bremser ned mens den beveger seg oppover, slik at $a = -3.0\,\mathrm{m}\,\mathrm{s}^{-2}$.
+a)  Heisen bremser ned mens den beveger seg oppover, slik at $a = -3.0\ \mathrm{m}\,\mathrm{s}^{-2}$.
 
 b)  Heisen er i fritt fall (tau røk!). Hva er $N$ da, og hva ville Ola oppleve?
 
 ::: {.fasit}
-a) $5.4\cdot 10^{2}\,\mathrm{N}$ · b) $0\,\mathrm{N}$
+a) $5.4\cdot 10^{2}\ \mathrm{N}$ · b) $0\ \mathrm{N}$
 :::
 
 :::
@@ -238,28 +238,28 @@ Verdiene til $\mu_s$ og $\mu_k$ avhenger sterkt av overflatene. Is mot stål gir
 ::: {.eksempel}
 [Eksempel: Kasse på gulv]{.eks-tittel}
 
-En kasse med masse $m = 15\,\mathrm{kg}$ står på et gulv med statisk friksjonskoeffisient $\mu_s = 0.40$. Du skyver horisontalt med kraft $F = 40\,\mathrm{N}$. Begynner kassen å bevege seg?
+En kasse med masse $m = 15\ \mathrm{kg}$ står på et gulv med statisk friksjonskoeffisient $\mu_s = 0.40$. Du skyver horisontalt med kraft $F = 40\ \mathrm{N}$. Begynner kassen å bevege seg?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Normalkraften er $N = m\mathrm{g} = 15\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2} = 147.2\,\mathrm{N}$. Maksimal hvilefriksjon er $$R_{s,\text{maks}} = \mu_s \cdot N = 0.40 \cdot 147.2\,\mathrm{N}
-    = 58.9\,\mathrm{N} \approx \underline{\underline{59\,\mathrm{N}}}$$ Siden $F = 40\,\mathrm{N} < R_{s,\text{maks}} = 59\,\mathrm{N}$, holder hvilefriksjonen kassen i ro. Den beveger seg ikke.
+Normalkraften er $N = m\mathrm{g} = 15\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2} = 147.2\ \mathrm{N}$. Maksimal hvilefriksjon er $$R_{s,\text{maks}} = \mu_s \cdot N = 0.40 \cdot 147.2\ \mathrm{N}
+    = 58.9\ \mathrm{N} \approx \underline{\underline{59\ \mathrm{N}}}$$ Siden $F = 40\ \mathrm{N} < R_{s,\text{maks}} = 59\ \mathrm{N}$, holder hvilefriksjonen kassen i ro. Den beveger seg ikke.
 
 :::
 
 ::: {.oppgave tittel="Flytte et skap"}
 [Flytte et skap]{.oppg-tittel}
 
-Et skap har masse $m = 80\,\mathrm{kg}$ og står på et tregulv med $\mu_s = 0.35$.
+Et skap har masse $m = 80\ \mathrm{kg}$ og står på et tregulv med $\mu_s = 0.35$.
 
 a)  Hva er den minste horisontale kraften som trengs for å sette skapet i bevegelse?
 
-b)  To personer skyver med en samlet kraft på $F = 260\,\mathrm{N}$. Begynner skapet å bevege seg? Forklar.
+b)  To personer skyver med en samlet kraft på $F = 260\ \mathrm{N}$. Begynner skapet å bevege seg? Forklar.
 
 ::: {.fasit}
-$2.7\cdot 10^{2}\,\mathrm{N}$
+$2.7\cdot 10^{2}\ \mathrm{N}$
 :::
 
 :::
@@ -283,7 +283,7 @@ Akselerasjonen (retardasjonen) avhenger altså *ikke* av massen — kun av friks
 ::: {.eksempel}
 [Eksempel: Boks som sklir]{.eks-tittel}
 
-En boks med masse $m = 10\,\mathrm{kg}$ glir langs et gulv med kinetisk friksjonskoeffisient $\mu_k = 0.30$. Ingen andre horisontale krefter virker.
+En boks med masse $m = 10\ \mathrm{kg}$ glir langs et gulv med kinetisk friksjonskoeffisient $\mu_k = 0.30$. Ingen andre horisontale krefter virker.
 
 a)  Hva er friksjonskraften på boksen?
 
@@ -293,27 +293,27 @@ b)  Hva er boksens akselerasjon?
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-**a)** Normalkraften er $N = m\mathrm{g} = 10\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2} = 98.1\,\mathrm{N}$. $$R = \mu_k \cdot N = 0.30 \cdot 98.1\,\mathrm{N} = 29.4\,\mathrm{N} \approx \underline{\underline{29\,\mathrm{N}}}$$
+**a)** Normalkraften er $N = m\mathrm{g} = 10\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2} = 98.1\ \mathrm{N}$. $$R = \mu_k \cdot N = 0.30 \cdot 98.1\ \mathrm{N} = 29.4\ \mathrm{N} \approx \underline{\underline{29\ \mathrm{N}}}$$
 
 **b)** Friksjonskraften er eneste horisontale kraft, og den peker motsatt av bevegelsesretningen. Newtons 2. lov gir $$\sum F = -R = ma \implies a = -\frac{R}{m}
-    = -\frac{29.4\,\mathrm{N}}{10\,\mathrm{kg}}
-    = -2.94\,\mathrm{m}\,\mathrm{s}^{-2} \approx \underline{\underline{-2.9\,\mathrm{m}\,\mathrm{s}^{-2}}}$$ Minustegnet betyr at boksen bremser ned.
+    = -\frac{29.4\ \mathrm{N}}{10\ \mathrm{kg}}
+    = -2.94\ \mathrm{m}\,\mathrm{s}^{-2} \approx \underline{\underline{-2.9\ \mathrm{m}\,\mathrm{s}^{-2}}}$$ Minustegnet betyr at boksen bremser ned.
 
 :::
 
 ::: {.oppgave tittel="Hockeypuck på is"}
 [Hockeypuck på is]{.oppg-tittel}
 
-En hockeypuck har masse $m = 170\,\mathrm{g}$ og glir på is med $\mu_k = 0.030$.
+En hockeypuck har masse $m = 170\ \mathrm{g}$ og glir på is med $\mu_k = 0.030$.
 
 a)  Hva er friksjonskraften på pucken?
 
 b)  Hva er puckens akselerasjon?
 
-c)  Pucken skyves avgårde med startfart $v_0 = 15\,\mathrm{m}\,\mathrm{s}^{-1}$. Bruk kinematikk til å beregne hvor lang strekning den glir før den stopper.
+c)  Pucken skyves avgårde med startfart $v_0 = 15\ \mathrm{m}\,\mathrm{s}^{-1}$. Bruk kinematikk til å beregne hvor lang strekning den glir før den stopper.
 
 ::: {.fasit}
-a) $0.050\,\mathrm{N}$ · b) $-0.29\,\mathrm{m}\,\mathrm{s}^{-2}$ · c) $3.8\cdot 10^{2}\,\mathrm{m}$
+a) $0.050\ \mathrm{N}$ · b) $-0.29\ \mathrm{m}\,\mathrm{s}^{-2}$ · c) $3.8\cdot 10^{2}\ \mathrm{m}$
 :::
 
 :::
@@ -321,7 +321,7 @@ a) $0.050\,\mathrm{N}$ · b) $-0.29\,\mathrm{m}\,\mathrm{s}^{-2}$ · c) $3.8\cdo
 ::: {.oppgave tittel="Bremselengde for bildekk"}
 [Bremselengde for bildekk]{.oppg-tittel}
 
-Et kjøretøy bremser hardt på flatt underlag slik at hjulene låser seg og bildekket sklir. Startfarten er $v_0 = 80\,\mathrm{km}\,\mathrm{h}^{-1}$.
+Et kjøretøy bremser hardt på flatt underlag slik at hjulene låser seg og bildekket sklir. Startfarten er $v_0 = 80\ \mathrm{km}\,\mathrm{h}^{-1}$.
 
 a)  Vis ved hjelp av Newtons 2. lov og kinematikk at bremselengden er gitt ved $$s = \frac{v_0^2}{2\,\mu_k\,\mathrm{g}}.$$
 
@@ -330,7 +330,7 @@ b)  Beregn bremselengden for tørr asfalt ($\mu_k = 0.70$), våt vei ($\mu_k = 0
 c)  Hva skjer med bremselengden om farten dobles? Forklar med formelen.
 
 ::: {.fasit}
-a) $s = \frac{v_0^2}{2\,\mu_k\,\mathrm{g}}$ · b) $36\,\mathrm{m}$ · b) $63\,\mathrm{m}$ · b) $2.5\cdot 10^{2}\,\mathrm{m}$
+a) $s = \frac{v_0^2}{2\,\mu_k\,\mathrm{g}}$ · b) $36\ \mathrm{m}$ · b) $63\ \mathrm{m}$ · b) $2.5\cdot 10^{2}\ \mathrm{m}$
 :::
 
 :::
