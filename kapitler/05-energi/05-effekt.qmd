@@ -13,11 +13,11 @@ Effekt $P$ er et mål på hvor raskt energi omformes eller utfører arbeid. Den 
 
 Effekt $P$ kan uttrykkes som: $$\begin{aligned}
         P = \frac{W}{t}
-\end{aligned}$$ hvor $W$ er arbeidet eller energien som overføres, og $t$ er tiden det tar. Enheten for effekt er watt (W). For dere som kan å derivere: Den enda mer presise formuleringen av effekt er at $P=\text{d}W/\text{d}t$.
+\end{aligned}$$ hvor $W$ er arbeidet eller energien som overføres, og $t$ er tiden det tar. Enheten for effekt er watt (W). For dere som kan å derivere: Den enda mer presise formuleringen av effekt er at $P=\mathrm{d}W/\mathrm{d}t$.
 
 :::
 
-Enheten for effekt er watt (W). Samtidig ser vi fra formelen over at vi må ha sammenhengen $1 \, \mathrm{W} = 1 \, \mathrm{J/s}$. Dette betyr at én watt tilsvarer at én joule energi overføres hvert sekund. Under *elektrisitet* viser vi at effekt i elektrisk sammenheng, er $P=U\cdot I$, der $U$ er spenning og $I$ er strømstyrke. I det tilfellet er det snakk om elektrisk energi (elektrisk arbeid) som overføres per tidsenhet. Men selve begrepet
+Enheten for effekt er watt (W). Samtidig ser vi fra formelen over at vi må ha sammenhengen $1\ \mathrm{W} = 1\ \mathrm{J/s}$. Dette betyr at én watt tilsvarer at én joule energi overføres hvert sekund. Under *elektrisitet* viser vi at effekt i elektrisk sammenheng, er $P=U\cdot I$, der $U$ er spenning og $I$ er strømstyrke. I det tilfellet er det snakk om elektrisk energi (elektrisk arbeid) som overføres per tidsenhet. Men selve begrepet
 
 Effekt kan også uttrykkes i sammenheng med kraft og hastighet. Hvis en konstant kraft $F$ virker på et objekt som beveger seg med en hastighet $v$, kan effekten skrives som:
 
@@ -34,16 +34,16 @@ Denne formelen viser at jo større kraft eller hastighet, desto mer arbeid utfø
 ::: {.oppgave tittel="Løpe opp trappene"}
 [Løpe opp trappene]{.oppg-tittel}
 
-Eva har masse $m = 70\,\mathrm{kg}$ og løper opp trappene fra første til fjerde etasje. Høydeforskjellen er $h = 9.0\,\mathrm{m}$, og det tar henne $t = 12\,\mathrm{s}$.
+Eva har masse $m = 70\ \mathrm{kg}$ og løper opp trappene fra første til fjerde etasje. Høydeforskjellen er $h = 9.0\ \mathrm{m}$, og det tar henne $t = 12\ \mathrm{s}$.
 
 a)  Hvor stort arbeid gjør Eva mot tyngdekraften?
 
 b)  Hvor stor er den gjennomsnittlige effekten hennes?
 
-c)  En vanlig vannkoker har effekt på omtrent $2000\,\mathrm{W}$. Sammenlikn med svaret i b).
+c)  En vanlig vannkoker har effekt på omtrent $2\ \mathrm{kW}$. <!-- tillegg: Claude: notasjon, 2000 W → 2 kW (prefiks) --> Sammenlikn med svaret i b).
 
 ::: {.fasit}
-a) $6.2\,\mathrm{kJ}$ · b) $5.2\cdot 10^{2}\,\mathrm{W}$
+a) $6.2\ \mathrm{kJ}$ · b) $5.2\cdot 10^{2}\ \mathrm{W}$
 :::
 
 :::
@@ -51,7 +51,7 @@ a) $6.2\,\mathrm{kJ}$ · b) $5.2\cdot 10^{2}\,\mathrm{W}$
 ::: {.oppgave tittel="Bil i konstant fart"}
 [Bil i konstant fart]{.oppg-tittel}
 
-En bil kjører med konstant fart $v = 90\,\mathrm{km}\,\mathrm{h}^{-1}$ på flat vei. Luftmotstand og rullemotstand gir til sammen en kraft på $F = 600\,\mathrm{N}$ mot bevegelsen.
+En bil kjører med konstant fart $v = 90\ \mathrm{km}\,\mathrm{h}^{-1}$ på flat vei. Luftmotstand og rullemotstand gir til sammen en kraft på $F = 600\ \mathrm{N}$ mot bevegelsen.
 
 a)  Hvor stor kraft må hjulene skyve bilen fremover med for at farten skal være konstant? Forklar med Newtons 1. lov.
 
@@ -60,7 +60,7 @@ b)  Hvor stor effekt må motoren levere til hjulene?
 c)  Hvor mye energi går med til å holde farten konstant i én time?
 
 ::: {.fasit}
-b) $15\,\mathrm{kW}$ · c) $54\,\mathrm{MJ}$
+b) $15\ \mathrm{kW}$ · c) $54\ \mathrm{MJ}$
 :::
 
 :::

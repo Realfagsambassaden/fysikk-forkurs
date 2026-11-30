@@ -134,7 +134,8 @@ $486\ \mathrm{nm}$
 Hva er den lengste bølgelengden et foton kan ha og fortsatt ionisere et hydrogenatom i grunntilstanden? Hvilken del av spekteret er det?
 
 ::: {.fasit}
-$91\ \mathrm{nm}$
+$91.2\ \mathrm{nm}$
+<!-- tillegg: Claude: notasjon, 91 → 91.2 nm (tre gjeldende siffer som 13.6 eV) -->
 :::
 :::
 

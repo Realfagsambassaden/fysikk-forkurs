@@ -17,7 +17,7 @@ I hverdagslivet bruker vi ordet *arbeid* om noe vi gjør over tid. Men i fysikk 
 
 Arbeidet $W$ som utføres av en kraft $\vec{F}$ over en forflytning $\vec{s}$ er gitt ved prikkproduktet: $$\begin{aligned}
         W = \vec{F} \cdot \vec{s} = F \cdot s \cdot \cos\theta
-\end{aligned}$$ Her er $\theta$ vinkelen mellom kraftretningen og forflytningsretningen. Arbeid er en skalar og måles i joule $(\mathrm{J})$, der $1\,\mathrm{J} = 1\,\mathrm{N}\,\mathrm{m}$. For dere som kan integrere: Merk at definisjonen egentlig er $W = \int \vec{F} \cdot d\vec{s}$, som for konstant kraft gir formelen over.
+\end{aligned}$$ Her er $\theta$ vinkelen mellom kraftretningen og forflytningsretningen. Arbeid er en skalar og måles i joule $(\mathrm{J})$, der $1\ \mathrm{J} = 1\ \mathrm{N}\,\mathrm{m}$. For dere som kan integrere: Merk at definisjonen egentlig er $W = \int \vec{F} \cdot \mathrm{d}\vec{s}$, som for konstant kraft gir formelen over.
 
 :::
 
@@ -25,7 +25,7 @@ Legg merke til at vi tar skalarproduktet mellom kraft og forflytning. Det sikrer
 
 ::: {.eksempel}
 [Eksempel: Dytte en boks]{.eks-tittel}
-En boks dyttes langs et gulv med en kraft $F = 10\,\mathrm{N}$ over en avstand $s = 5.0\,\mathrm{m}$. Kraften virker i samme retning som bevegelsen ($\theta = 0^\circ$):
+En boks dyttes langs et gulv med en kraft $F = 10\ \mathrm{N}$ over en avstand $s = 5.0\ \mathrm{m}$. Kraften virker i samme retning som bevegelsen ($\theta = 0^\circ$):
 
 ::: center
 ![](../../bilder/tres/arbeidbokseksempel.png){.kompendium-bilde}
@@ -34,14 +34,14 @@ En boks dyttes langs et gulv med en kraft $F = 10\,\mathrm{N}$ over en avstand $
 :::
 
 ::: {.losning}
-$$W = F \cdot s \cdot \cos(0^\circ) = 10\,\mathrm{N} \cdot 5.0\,\mathrm{m} \cdot 1 = \underline{\underline{50\,\mathrm{J}}}$$
+$$W = F \cdot s \cdot \cos(0^\circ) = 10\ \mathrm{N} \cdot 5.0\ \mathrm{m} \cdot 1 = \underline{\underline{50\ \mathrm{J}}}$$
 :::
 :::
 
 ::: {.eksempel}
 [Eksempel: Slede på Hyrox-trening]{.eks-tittel}
 
-I en Hyrox-treningstime dyttes en slede $s = 10\,\mathrm{m}$ horisontalt med en kraft $F = 2.0\,\mathrm{kN}$. Sleden har konstant fart.
+I en Hyrox-treningstime dyttes en slede $s = 10\ \mathrm{m}$ horisontalt med en kraft $F = 2.0\ \mathrm{kN}$. Sleden har konstant fart.
 
 a)  Beregn arbeidet kraften $\vec{F}$ utfører.
 
@@ -51,9 +51,9 @@ b)  Beregn arbeidet som normalkraften $\vec{N}$, tyngdekraften $\vec{G}$ og frik
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-**a)** Kraften $\vec{F}$ virker i samme retning som bevegelsen, så $\theta = 0^\circ$ og $\cos\theta = 1$: $$W_F = F\cdot s\cdot\cos 0^\circ = 2.0\cdot 10^{3}\,\mathrm{N}\cdot10\,\mathrm{m}\cdot 1 = \underline{\underline{20\,\mathrm{kJ}}}$$
+**a)** Kraften $\vec{F}$ virker i samme retning som bevegelsen, så $\theta = 0^\circ$ og $\cos\theta = 1$: $$W_F = F\cdot s\cdot\cos 0^\circ = 2.0\cdot 10^{3}\ \mathrm{N}\cdot10\ \mathrm{m}\cdot 1 = \underline{\underline{20\ \mathrm{kJ}}}$$
 
-**b)** Normalkraften $\vec{N}$ peker rett opp og tyngdekraften $\vec{G}$ rett ned. Begge står vinkelrett på bevegelsen, så $\theta = 90^\circ$ og $\cos\theta = 0$: $$\underline{\underline{W_N = 0}} \qquad \text{og} \qquad \underline{\underline{W_G = 0}}$$ For å finne friksjonskraften bruker vi at farten er konstant. Da er akselerasjonen null, og Newtons 1. lov gir at kraftsummen langs bevegelsen er null. Friksjonskraften er derfor like stor som skyvekraften, $R = F = 2.0\,\mathrm{kN}$, men peker motsatt vei av bevegelsen ($\theta = 180^\circ$, $\cos\theta = -1$): $$W_R = R\cdot s\cdot\cos 180^\circ = 2.0\cdot 10^{3}\,\mathrm{N}\cdot10\,\mathrm{m}\cdot(-1) = \underline{\underline{-20\,\mathrm{kJ}}}$$ Legg merke til at det totale arbeidet på sleden blir null: $W_F + W_N + W_G + W_R = 0$. Det henger sammen med at farten til sleden ikke endrer seg — mer om dette i seksjonen om arbeid-energi-setningen.
+**b)** Normalkraften $\vec{N}$ peker rett opp og tyngdekraften $\vec{G}$ rett ned. Begge står vinkelrett på bevegelsen, så $\theta = 90^\circ$ og $\cos\theta = 0$: $$\underline{\underline{W_N = 0}} \qquad \text{og} \qquad \underline{\underline{W_G = 0}}$$ For å finne friksjonskraften bruker vi at farten er konstant. Da er akselerasjonen null, og Newtons 1. lov gir at kraftsummen langs bevegelsen er null. Friksjonskraften er derfor like stor som skyvekraften, $R = F = 2.0\ \mathrm{kN}$, men peker motsatt vei av bevegelsen ($\theta = 180^\circ$, $\cos\theta = -1$): $$W_R = R\cdot s\cdot\cos 180^\circ = 2.0\cdot 10^{3}\ \mathrm{N}\cdot10\ \mathrm{m}\cdot(-1) = \underline{\underline{-20\ \mathrm{kJ}}}$$ Legg merke til at det totale arbeidet på sleden blir null: $W_F + W_N + W_G + W_R = 0$. Det henger sammen med at farten til sleden ikke endrer seg — mer om dette i seksjonen om arbeid-energi-setningen.
 
 :::
 
@@ -72,7 +72,7 @@ Figurene nedenfor illustrerer de to tilfellene grafisk: i begge tilfeller er arb
 ::: {.oppgave tittel="Arbeid med konstant kraft"}
 [Arbeid med konstant kraft]{.oppg-tittel}
 
-Eva drar en kasse $s = 12\,\mathrm{m}$ bortover et flatt gulv. Hun drar i et tau med kraften $F = 150\,\mathrm{N}$, og tauet danner vinkelen $\theta = 25^\circ$ med gulvet. Friksjonskraften på kassen er $R = 110\,\mathrm{N}$.
+Eva drar en kasse $s = 12\ \mathrm{m}$ bortover et flatt gulv. Hun drar i et tau med kraften $F = 150\ \mathrm{N}$, og tauet danner vinkelen $\theta = 25^\circ$ med gulvet. Friksjonskraften på kassen er $R = 110\ \mathrm{N}$.
 
 a)  Hvor stort arbeid gjør Eva på kassen?
 
@@ -81,7 +81,7 @@ b)  Hvor stort arbeid gjør friksjonskraften? Forklar hvorfor svaret blir negati
 c)  Hvor stort arbeid gjør tyngdekraften og normalkraften på kassen? Forklar svaret.
 
 ::: {.fasit}
-a) $1.6\,\mathrm{kJ}$ · b) $-1.3\,\mathrm{kJ}$ · c) $W_G = 0$ · c) $W_N = 0$
+a) $1.6\ \mathrm{kJ}$ · b) $-1.3\ \mathrm{kJ}$ · c) $W_G = 0$ · c) $W_N = 0$
 :::
 
 :::
@@ -89,16 +89,16 @@ a) $1.6\,\mathrm{kJ}$ · b) $-1.3\,\mathrm{kJ}$ · c) $W_G = 0$ · c) $W_N = 0$
 ::: {.oppgave tittel="Arbeid på en fjær"}
 [Arbeid på en fjær]{.oppg-tittel}
 
-En fjær har fjærkonstant $k = 400\,\mathrm{N}\,\mathrm{m}^{-1}$.
+En fjær har fjærkonstant $k = 400\ \mathrm{N}\,\mathrm{m}^{-1}$.
 
-a)  Hvor stort arbeid må du gjøre for å presse fjæra sammen $x = 5.0\,\mathrm{cm}$?
+a)  Hvor stort arbeid må du gjøre for å presse fjæra sammen $x = 5.0\ \mathrm{cm}$?
 
-b)  Hvor stort arbeid må du gjøre for å presse den sammen $x = 10\,\mathrm{cm}$?
+b)  Hvor stort arbeid må du gjøre for å presse den sammen $x = 10\ \mathrm{cm}$?
 
 c)  Kompresjonen ble doblet, men arbeidet ble ikke doblet. Forklar hvorfor, gjerne ved hjelp av arealet under $F(x)$-grafen.
 
 ::: {.fasit}
-a) $0.50\,\mathrm{J}$ · b) $2.0\,\mathrm{J}$
+a) $0.50\ \mathrm{J}$ · b) $2.0\ \mathrm{J}$
 :::
 
 :::

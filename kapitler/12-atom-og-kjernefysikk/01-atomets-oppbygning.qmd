@@ -115,7 +115,8 @@ $2.4\cdot10^{17}\ \mathrm{kg/m^3}$
 I et hydrogenatom er elektronet i gjennomsnitt $5.3\cdot10^{-11}\ \mathrm{m}$ fra protonet. Finn den elektriske kraften og gravitasjonskraften mellom dem, og forholdet mellom kreftene.
 
 ::: {.fasit}
-$8.2\cdot10^{-8}\ \mathrm{N}$ · $3.6\cdot10^{-47}\ \mathrm{N}$ · $2\cdot10^{39}$
+$8.2\cdot10^{-8}\ \mathrm{N}$ · $3.6\cdot10^{-47}\ \mathrm{N}$ · $2.3\cdot10^{39}$
+<!-- tillegg: Claude: notasjon, forholdet 2·10³⁹ → 2.3·10³⁹ (gjeldende siffer) -->
 :::
 :::
 
