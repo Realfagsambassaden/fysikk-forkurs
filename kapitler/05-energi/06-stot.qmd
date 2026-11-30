@@ -67,7 +67,7 @@ Newtons pendel
 ::: {.eksempel}
 [Eksempel: Elastisk kollisjon mellom to like vogner]{.eks-tittel}
 
-En vogn med masse $m = 2.0 \, \mathrm{kg}$ og fart $v_1 = 3.0 \, \mathrm{m/s}$ krasjer inn i en annen vogn med samme masse $m = 2.0 \, \mathrm{kg}$ som står stille ($v_2 = 0$) på et friksjonsfritt underlag. Det er ingen ytre krefter som virker på systemet (vogn 1 + vogn 2), og det utføres ikke arbeid på systemet under kollisjonen. Vi skal finne hastighetene $u_1$ og $u_2$ til de to vognene etter kollisjonen.
+En vogn med masse $m = 2.0\ \mathrm{kg}$ og fart $v_1 = 3.0\ \mathrm{m/s}$ krasjer inn i en annen vogn med samme masse $m = 2.0\ \mathrm{kg}$ som står stille ($v_2 = 0$) på et friksjonsfritt underlag. Det er ingen ytre krefter som virker på systemet (vogn 1 + vogn 2), og det utføres ikke arbeid på systemet under kollisjonen. Vi skal finne hastighetene $u_1$ og $u_2$ til de to vognene etter kollisjonen.
 
 ::: {.losning}
 *Løsning:*\
@@ -88,16 +88,16 @@ I en elastisk kollisjon bevares også den kinetiske energien. Kinetisk energi f�
 **Løsning for hastighetene $u_1$ og $u_2$:**\
 Vi har nå to ligninger: 1. $v_1 = u_1 + u_2$ 2. $v_1^2 = u_1^2 + u_2^2$
 
-Ved å substituere $u_2 = v_1 - u_1$ fra den første ligningen inn i den andre ligningen, får vi: $$v_1^2 = u_1^2 + (v_1 - u_1)^2$$ Utvid $(v_1 - u_1)^2$: $$v_1^2 = u_1^2 + v_1^2 - 2 v_1 u_1 + u_1^2$$ Forenkle ved å samle ledd: $$v_1^2 = 2u_1^2 - 2v_1 u_1 + v_1^2$$ Trekk $v_1^2$ fra begge sider: $$0 = 2u_1^2 - 2v_1 u_1$$ Del begge sider på 2: $$0 = u_1(u_1 - v_1)$$ Dette gir to mulige løsninger: enten $u_1 = 0$ eller $u_1 = v_1$. Løsningen $u_1 = v_1$ gir $u_2 = 0$: da har vogn 1 samme fart som før og vogn 2 står fortsatt stille, som om vognene aldri traff hverandre. Det kan ikke skje når vogn 1 kjører inn i vogn 2. Den fysiske løsningen er derfor $u_1 = 0$. Dermed har vi: $$\underline{\underline{u_1 = 0}} \quad \text{og} \quad \underline{\underline{u_2 = v_1 = 3.0 \, \mathrm{m/s}}}$$
+Ved å substituere $u_2 = v_1 - u_1$ fra den første ligningen inn i den andre ligningen, får vi: $$v_1^2 = u_1^2 + (v_1 - u_1)^2$$ Utvid $(v_1 - u_1)^2$: $$v_1^2 = u_1^2 + v_1^2 - 2 v_1 u_1 + u_1^2$$ Forenkle ved å samle ledd: $$v_1^2 = 2u_1^2 - 2v_1 u_1 + v_1^2$$ Trekk $v_1^2$ fra begge sider: $$0 = 2u_1^2 - 2v_1 u_1$$ Del begge sider på 2: $$0 = u_1(u_1 - v_1)$$ Dette gir to mulige løsninger: enten $u_1 = 0$ eller $u_1 = v_1$. Løsningen $u_1 = v_1$ gir $u_2 = 0$: da har vogn 1 samme fart som før og vogn 2 står fortsatt stille, som om vognene aldri traff hverandre. Det kan ikke skje når vogn 1 kjører inn i vogn 2. Den fysiske løsningen er derfor $u_1 = 0$. Dermed har vi: $$\underline{\underline{u_1 = 0}} \quad \text{og} \quad \underline{\underline{u_2 = v_1 = 3.0\ \mathrm{m/s}}}$$
 
-Etter kollisjonen står vogn 1 stille ($u_1 = 0$), og vogn 2 beveger seg med en fart på $u_2 = 3.0 \, \mathrm{m/s}$.
+Etter kollisjonen står vogn 1 stille ($u_1 = 0$), og vogn 2 beveger seg med en fart på $u_2 = 3.0\ \mathrm{m/s}$.
 :::
 :::
 
 ::: {.eksempel}
 [Eksempel: Elastisk kollisjon mellom vogner med ulik masse]{.eks-tittel}
 
-To vogner ruller mot hverandre på et friksjonsfritt underlag. Vogn 1 har masse $m_1 = 2.0\,\mathrm{kg}$ og fart $3.0\,\mathrm{m}\,\mathrm{s}^{-1}$ mot høyre. Vogn 2 har masse $m_2 = 1.0\,\mathrm{kg}$ og fart $2.0\,\mathrm{m}\,\mathrm{s}^{-1}$ mot venstre. Kollisjonen er elastisk.
+To vogner ruller mot hverandre på et friksjonsfritt underlag. Vogn 1 har masse $m_1 = 2.0\ \mathrm{kg}$ og fart $3.0\ \mathrm{m}\,\mathrm{s}^{-1}$ mot høyre. Vogn 2 har masse $m_2 = 1.0\ \mathrm{kg}$ og fart $2.0\ \mathrm{m}\,\mathrm{s}^{-1}$ mot venstre. Kollisjonen er elastisk.
 
 a)  Utled generelle formler for hastighetene $u_1$ og $u_2$ etter kollisjonen, uttrykt ved massene og hastighetene $v_1$ og $v_2$ før kollisjonen.
 
@@ -139,16 +139,16 @@ $\displaystyle u_1 = \frac{(m_1 - m_2)\,v_1 + 2m_2v_2}{m_1 + m_2}, \qquad u_2 = 
 
 Som en sjekk kan vi sette inn $m_1 = m_2$ og $v_2 = 0$. Da får vi $u_1 = 0$ og $u_2 = v_1$, akkurat som i forrige eksempel med like vogner.
 
-**b)** Vi setter inn $m_1 = 2.0\,\mathrm{kg}$, $m_2 = 1.0\,\mathrm{kg}$, $v_1 = 3.0\,\mathrm{m}\,\mathrm{s}^{-1}$ og $v_2 = -2.0\,\mathrm{m}\,\mathrm{s}^{-1}$: $$u_1 = \frac{(2.0\,\mathrm{kg} - 1.0\,\mathrm{kg})\cdot3.0\,\mathrm{m}\,\mathrm{s}^{-1} + 2\cdot1.0\,\mathrm{kg}\cdot(-2.0\,\mathrm{m}\,\mathrm{s}^{-1})}{3.0\,\mathrm{kg}}
-    = \underline{\underline{-0.33\,\mathrm{m}\,\mathrm{s}^{-1}}}$$ $$u_2 = \frac{(1.0\,\mathrm{kg} - 2.0\,\mathrm{kg})\cdot(-2.0\,\mathrm{m}\,\mathrm{s}^{-1}) + 2\cdot2.0\,\mathrm{kg}\cdot3.0\,\mathrm{m}\,\mathrm{s}^{-1}}{3.0\,\mathrm{kg}}
-    = \underline{\underline{4.7\,\mathrm{m}\,\mathrm{s}^{-1}}}$$ Vogn 1 snur og ruller sakte mot venstre, mens vogn 2 spretter tilbake mot høyre med stor fart. Vi kan sjekke at bevegelsesmengden er bevart: før er den $2.0\,\mathrm{kg}\cdot3.0\,\mathrm{m}\,\mathrm{s}^{-1} + 1.0\,\mathrm{kg}\cdot(-2.0\,\mathrm{m}\,\mathrm{s}^{-1}) = 4.0\,\mathrm{kg}\,\mathrm{m}\,\mathrm{s}^{-1}$, og etter er den $2.0\,\mathrm{kg}\cdot(-0.33\,\mathrm{m}\,\mathrm{s}^{-1}) + 1.0\,\mathrm{kg}\cdot4.7\,\mathrm{m}\,\mathrm{s}^{-1} \approx 4.0\,\mathrm{kg}\,\mathrm{m}\,\mathrm{s}^{-1}$.
+**b)** Vi setter inn $m_1 = 2.0\ \mathrm{kg}$, $m_2 = 1.0\ \mathrm{kg}$, $v_1 = 3.0\ \mathrm{m}\,\mathrm{s}^{-1}$ og $v_2 = -2.0\ \mathrm{m}\,\mathrm{s}^{-1}$: $$u_1 = \frac{(2.0\ \mathrm{kg} - 1.0\ \mathrm{kg})\cdot3.0\ \mathrm{m}\,\mathrm{s}^{-1} + 2\cdot1.0\ \mathrm{kg}\cdot(-2.0\ \mathrm{m}\,\mathrm{s}^{-1})}{3.0\ \mathrm{kg}}
+    = \underline{\underline{-0.33\ \mathrm{m}\,\mathrm{s}^{-1}}}$$ $$u_2 = \frac{(1.0\ \mathrm{kg} - 2.0\ \mathrm{kg})\cdot(-2.0\ \mathrm{m}\,\mathrm{s}^{-1}) + 2\cdot2.0\ \mathrm{kg}\cdot3.0\ \mathrm{m}\,\mathrm{s}^{-1}}{3.0\ \mathrm{kg}}
+    = \underline{\underline{4.7\ \mathrm{m}\,\mathrm{s}^{-1}}}$$ Vogn 1 snur og ruller sakte mot venstre, mens vogn 2 spretter tilbake mot høyre med stor fart. Vi kan sjekke at bevegelsesmengden er bevart: før er den $2.0\ \mathrm{kg}\cdot3.0\ \mathrm{m}\,\mathrm{s}^{-1} + 1.0\ \mathrm{kg}\cdot(-2.0\ \mathrm{m}\,\mathrm{s}^{-1}) = 4.0\ \mathrm{kg}\,\mathrm{m}\,\mathrm{s}^{-1}$, og etter er den $2.0\ \mathrm{kg}\cdot(-0.33\ \mathrm{m}\,\mathrm{s}^{-1}) + 1.0\ \mathrm{kg}\cdot4.7\ \mathrm{m}\,\mathrm{s}^{-1} \approx 4.0\ \mathrm{kg}\,\mathrm{m}\,\mathrm{s}^{-1}$.
 
 :::
 
 ::: {.oppgave tittel="Sjekk av elastisk støt"}
 [Sjekk av elastisk støt]{.oppg-tittel}
 
-Vogn 1 med masse $m_1 = 1.0\,\mathrm{kg}$ ruller med fart $4.0\,\mathrm{m}\,\mathrm{s}^{-1}$ mot vogn 2 med masse $m_2 = 3.0\,\mathrm{kg}$, som står i ro. Etter støtet ruller vogn 1 *tilbake* med fart $2.0\,\mathrm{m}\,\mathrm{s}^{-1}$, mens vogn 2 ruller fremover med fart $2.0\,\mathrm{m}\,\mathrm{s}^{-1}$.
+Vogn 1 med masse $m_1 = 1.0\ \mathrm{kg}$ ruller med fart $4.0\ \mathrm{m}\,\mathrm{s}^{-1}$ mot vogn 2 med masse $m_2 = 3.0\ \mathrm{kg}$, som står i ro. Etter støtet ruller vogn 1 *tilbake* med fart $2.0\ \mathrm{m}\,\mathrm{s}^{-1}$, mens vogn 2 ruller fremover med fart $2.0\ \mathrm{m}\,\mathrm{s}^{-1}$.
 
 a)  Vis at bevegelsesmengden er bevart. (Husk at hastigheten er negativ når vogna ruller tilbake.)
 
@@ -164,7 +164,7 @@ Uelastisk støt ble behandlet i seksjonen, der vi så at bevegelsesmengden er be
 ::: {.oppgave tittel="Energitap i et uelastisk støt"}
 [Energitap i et uelastisk støt]{.oppg-tittel}
 
-En vogn med masse $2.0\,\mathrm{kg}$ ruller med fart $3.0\,\mathrm{m}\,\mathrm{s}^{-1}$ og kolliderer med en vogn med masse $1.0\,\mathrm{kg}$ som står i ro. Vognene henger fast i hverandre etter støtet.
+En vogn med masse $2.0\ \mathrm{kg}$ ruller med fart $3.0\ \mathrm{m}\,\mathrm{s}^{-1}$ og kolliderer med en vogn med masse $1.0\ \mathrm{kg}$ som står i ro. Vognene henger fast i hverandre etter støtet.
 
 a)  Finn den felles farten til vognene etter støtet.
 
@@ -173,7 +173,7 @@ b)  Finn den totale kinetiske energien før og etter støtet.
 c)  Hvor mye kinetisk energi gikk tapt, og hva ble den omdannet til?
 
 ::: {.fasit}
-a) $2.0\,\mathrm{m}\,\mathrm{s}^{-1}$ · b) $9.0\,\mathrm{J}$ · b) $6.0\,\mathrm{J}$ · c) $3.0\,\mathrm{J}$
+a) $2.0\ \mathrm{m}\,\mathrm{s}^{-1}$ · b) $9.0\ \mathrm{J}$ · b) $6.0\ \mathrm{J}$ · c) $3.0\ \mathrm{J}$
 :::
 
 :::

@@ -22,17 +22,17 @@ Energitap i et system er energi som har forlatt systemet eller endret kvalitet t
 ::: {.eksempel}
 [Eksempel: Energiforskjell og energitap i et fall]{.eks-tittel}
 
-En ball med masse $0.50 \, \mathrm{kg}$ slippes fra en høyde på $10 \, \mathrm{m}$. Rett før ballen treffer bakken, har den en hastighet på $12 \, \mathrm{m/s}$. Vi antar at noe energi har gått tapt på grunn av luftmotstand. Beregn energitapet ved å sammenligne den potensielle energien på toppen med den kinetiske energien rett før bakken.
+En ball med masse $0.50\ \mathrm{kg}$ slippes fra en høyde på $10\ \mathrm{m}$. Rett før ballen treffer bakken, har den en hastighet på $12\ \mathrm{m/s}$. Vi antar at noe energi har gått tapt på grunn av luftmotstand. Beregn energitapet ved å sammenligne den potensielle energien på toppen med den kinetiske energien rett før bakken.
 
 ::: {.losning}
 **Del 1: Potensiell energi på toppen**\
-Den potensielle energien ballen har på toppen, før den slippes, kan beregnes med formelen: $$E_p = m\mathrm{g}h$$ hvor $m = 0.50 \, \mathrm{kg}$, $\mathrm{g} = 9.81 \, \mathrm{m/s}^2$, og $h = 10 \, \mathrm{m}$: $$E_p = 0.50 \, \mathrm{kg} \cdot 9.81 \, \mathrm{m/s}^2 \cdot 10 \, \mathrm{m} = 49.05 \, \mathrm{J}$$ Dette er den totale potensielle energien som ballen har før fallet.
+Den potensielle energien ballen har på toppen, før den slippes, kan beregnes med formelen: $$E_p = m\mathrm{g}h$$ hvor $m = 0.50\ \mathrm{kg}$, $\mathrm{g} = 9.81\ \mathrm{m/s}^2$, og $h = 10\ \mathrm{m}$: $$E_p = 0.50\ \mathrm{kg} \cdot 9.81\ \mathrm{m/s}^2 \cdot 10\ \mathrm{m} = 49.05\ \mathrm{J}$$ Dette er den totale potensielle energien som ballen har før fallet.
 
 **Del 2: Kinetisk energi rett før bakken**\
-Når ballen nærmer seg bakken med en hastighet på $12 \, \mathrm{m/s}$, kan vi beregne dens kinetiske energi: $$E_\text{K} = \frac{1}{2} m v^2$$ hvor $m = 0.50 \, \mathrm{kg}$ og $v = 12 \, \mathrm{m/s}$: $$E_\text{K} = \frac{1}{2} \cdot 0.50 \, \mathrm{kg} \cdot (12 \, \mathrm{m/s})^2 = 36 \, \mathrm{J}$$ Dette er den kinetiske energien ballen har rett før den treffer bakken.
+Når ballen nærmer seg bakken med en hastighet på $12\ \mathrm{m/s}$, kan vi beregne dens kinetiske energi: $$E_\text{K} = \frac{1}{2} m v^2$$ hvor $m = 0.50\ \mathrm{kg}$ og $v = 12\ \mathrm{m/s}$: $$E_\text{K} = \frac{1}{2} \cdot 0.50\ \mathrm{kg} \cdot (12\ \mathrm{m/s})^2 = 36\ \mathrm{J}$$ Dette er den kinetiske energien ballen har rett før den treffer bakken.
 
 **Del 3: Energitap på grunn av luftmotstand**\
-Forskjellen mellom den potensielle energien på toppen og den kinetiske energien rett før bakken gir oss energitapet som følge av luftmotstand: $$\Delta E = E_p - E_\text{K} = 49.05 \, \mathrm{J} - 36 \, \mathrm{J} = 13.05 \, \mathrm{J} \approx \underline{\underline{13 \, \mathrm{J}}}$$ Dette betyr at omtrent $13 \, \mathrm{J}$ av energien har blitt tapt på grunn av luftmotstanden i løpet av fallet.
+Forskjellen mellom den potensielle energien på toppen og den kinetiske energien rett før bakken gir oss energitapet som følge av luftmotstand: $$\Delta E = E_p - E_\text{K} = 49.05\ \mathrm{J} - 36\ \mathrm{J} = 13.05\ \mathrm{J} \approx \underline{\underline{13\ \mathrm{J}}}$$ Dette betyr at omtrent $13\ \mathrm{J}$ av energien har blitt tapt på grunn av luftmotstanden i løpet av fallet.
 :::
 :::
 
@@ -45,7 +45,7 @@ I et vannkraftverk renner vann fra et magasin, gjennom et rør og ned til et sko
 ::: {.eksempel}
 [Eksempel: Tapshøyde i et rør]{.eks-tittel}
 
-Vann renner fra et magasin, gjennom et rør og ned til et skovlhjul som ligger $h = 20\,\mathrm{m}$ under vannflaten i magasinet. Uten tap skulle vannet hatt farten $v_0 = \sqrt{2\mathrm{g}h}$ når det treffer skovlhjulet, men på grunn av tap i røret har det bare farten $v = 18.0\,\mathrm{m}\,\mathrm{s}^{-1}$.
+Vann renner fra et magasin, gjennom et rør og ned til et skovlhjul som ligger $h = 20\ \mathrm{m}$ under vannflaten i magasinet. Uten tap skulle vannet hatt farten $v_0 = \sqrt{2\mathrm{g}h}$ når det treffer skovlhjulet, men på grunn av tap i røret har det bare farten $v = 18.0\ \mathrm{m}\,\mathrm{s}^{-1}$.
 
 a)  Hvor stor fart $v_0$ ville vannet hatt uten tap?
 
@@ -57,20 +57,20 @@ b)  Hvor stor høyde tilsvarer tapet av kinetisk energi i vannet? Denne høyden 
 
 **a)** Uten tap er mekanisk energi bevart. Vi ser på en vannmengde med masse $m$ som starter i ro ved vannflaten. All potensiell energi blir omdannet til kinetisk energi: $$m\mathrm{g}h = \frac{1}{2}mv_0^2
     \quad\implies\quad
-    v_0 = \sqrt{2\mathrm{g}h} = \sqrt{2\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot20\,\mathrm{m}} = 19.8\,\mathrm{m}\,\mathrm{s}^{-1} \approx \underline{\underline{20\,\mathrm{m}\,\mathrm{s}^{-1}}}$$
+    v_0 = \sqrt{2\mathrm{g}h} = \sqrt{2\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}\cdot20\ \mathrm{m}} = 19.8\ \mathrm{m}\,\mathrm{s}^{-1} \approx \underline{\underline{20\ \mathrm{m}\,\mathrm{s}^{-1}}}$$
 
 **b)** Tapet av kinetisk energi er forskjellen mellom den kinetiske energien vannet skulle hatt, og den det faktisk har: $$\Delta E_\text{K} = \frac{1}{2}mv_0^2 - \frac{1}{2}mv^2$$ Tapshøyden er den høyden som svarer til denne energien, altså $m\mathrm{g}h_\text{tap} = \Delta E_\text{K}$. Siden $\frac{1}{2}mv_0^2 = m\mathrm{g}h$, får vi $$m\mathrm{g}h_\text{tap} = m\mathrm{g}h - \frac{1}{2}mv^2
     \quad\implies\quad
-    h_\text{tap} = h - \frac{v^2}{2\mathrm{g}}$$ Massen faller ut, så vi trenger ikke vite hvor mye vann det er. Med tall: $$h_\text{tap} = 20\,\mathrm{m} - \frac{(18.0\,\mathrm{m}\,\mathrm{s}^{-1})^2}{2\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}}
-    = 20\,\mathrm{m} - 16.5\,\mathrm{m}
-    = \underline{\underline{3.5\,\mathrm{m}}}$$ Tapet i røret tilsvarer altså at vannet hadde falt $3.5\,\mathrm{m}$ kortere enn det faktisk gjorde.
+    h_\text{tap} = h - \frac{v^2}{2\mathrm{g}}$$ Massen faller ut, så vi trenger ikke vite hvor mye vann det er. Med tall: $$h_\text{tap} = 20\ \mathrm{m} - \frac{(18.0\ \mathrm{m}\,\mathrm{s}^{-1})^2}{2\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}}
+    = 20\ \mathrm{m} - 16.5\ \mathrm{m}
+    = \underline{\underline{3.5\ \mathrm{m}}}$$ Tapet i røret tilsvarer altså at vannet hadde falt $3.5\ \mathrm{m}$ kortere enn det faktisk gjorde.
 
 :::
 
 ::: {.oppgave tittel="Syklist ned en bakke"}
 [Syklist ned en bakke]{.oppg-tittel}
 
-En syklist og sykkelen har til sammen masse $m = 90\,\mathrm{kg}$. Syklisten starter i ro på toppen av en bakke og triller ned uten å tråkke. Høydeforskjellen er $h = 25\,\mathrm{m}$, og farten nederst i bakken er $v = 15\,\mathrm{m}\,\mathrm{s}^{-1}$.
+En syklist og sykkelen har til sammen masse $m = 90\ \mathrm{kg}$. Syklisten starter i ro på toppen av en bakke og triller ned uten å tråkke. Høydeforskjellen er $h = 25\ \mathrm{m}$, og farten nederst i bakken er $v = 15\ \mathrm{m}\,\mathrm{s}^{-1}$.
 
 a)  Finn den potensielle energien på toppen, med bunnen av bakken som nullnivå.
 
@@ -81,7 +81,7 @@ c)  Hvor mye mekanisk energi har gått tapt? Hvor har denne energien blitt av?
 d)  Hvor mange prosent av den opprinnelige energien gikk tapt?
 
 ::: {.fasit}
-a) $22\,\mathrm{kJ}$ · b) $10\,\mathrm{kJ}$ · c) $12\,\mathrm{kJ}$ · d) $54\,\%$
+a) $22\ \mathrm{kJ}$ · b) $10\ \mathrm{kJ}$ · c) $12\ \mathrm{kJ}$ · d) $54\ \%$
 :::
 
 :::
@@ -89,16 +89,16 @@ a) $22\,\mathrm{kJ}$ · b) $10\,\mathrm{kJ}$ · c) $12\,\mathrm{kJ}$ · d) $54\,
 ::: {.oppgave tittel="Friksjon gir varme"}
 [Friksjon gir varme]{.oppg-tittel}
 
-En kloss med masse $m = 2.0\,\mathrm{kg}$ glir $s = 3.0\,\mathrm{m}$ bortover et horisontalt bord. Den kinetiske friksjonskoeffisienten er $\mu_k = 0.25$.
+En kloss med masse $m = 2.0\ \mathrm{kg}$ glir $s = 3.0\ \mathrm{m}$ bortover et horisontalt bord. Den kinetiske friksjonskoeffisienten er $\mu_k = 0.25$.
 
 a)  Finn friksjonskraften på klossen.
 
 b)  Hvor mye mekanisk energi blir omdannet til varme på denne strekningen?
 
-c)  Klossen hadde farten $v_0 = 4.0\,\mathrm{m}\,\mathrm{s}^{-1}$ i starten. Hvilken fart har den etter $3.0\,\mathrm{m}$?
+c)  Klossen hadde farten $v_0 = 4.0\ \mathrm{m}\,\mathrm{s}^{-1}$ i starten. Hvilken fart har den etter $3.0\ \mathrm{m}$?
 
 ::: {.fasit}
-a) $4.9\,\mathrm{N}$ · b) $15\,\mathrm{J}$ · c) $1.1\,\mathrm{m}\,\mathrm{s}^{-1}$
+a) $4.9\ \mathrm{N}$ · b) $15\ \mathrm{J}$ · c) $1.1\ \mathrm{m}\,\mathrm{s}^{-1}$
 :::
 
 :::

@@ -77,37 +77,38 @@ For varierende kraft — der akselerasjonen ikke er konstant — trenger man int
 
 ::: {.callout-tip title="Til ettertanke"}
 
-Merk at på samme måte som at $\Delta \vec{p}=\vec{F}\Delta t$ så er altså $\Delta E_\text{K}=\vec{F}\Delta \vec{s}$.
+Merk at på samme måte som at $\Delta \vec{p}=\vec{F}\Delta t$ så er altså $\Delta E_\text{K}=\vec{F}\cdot\Delta \vec{s}$.
 
 :::
 
-At $\Delta \vec{p}=\vec{F}\Delta t$ mens $\Delta E_\text{K}=\vec{F}\Delta \vec{s}$ synliggjør forskjellen på bevegelsesmengde og kinetisk energi: bevegelsesmengde er en vektor, kinetisk energi er en skalar. Bevegelsesmengden handler om kraft over tid, mens kinetisk energi handler om kraft over strekning. Og begge disse størrelsene inngår i egne bevaringslover. Derfor trenger vi begge to.
+At $\Delta \vec{p}=\vec{F}\Delta t$ mens $\Delta E_\text{K}=\vec{F}\cdot\Delta \vec{s}$ synliggjør forskjellen på bevegelsesmengde og kinetisk energi: bevegelsesmengde er en vektor, kinetisk energi er en skalar. Bevegelsesmengden handler om kraft over tid, mens kinetisk energi handler om kraft over strekning. Og begge disse størrelsene inngår i egne bevaringslover. Derfor trenger vi begge to.
 
 ::: {.eksempel}
 [Eksempel: Horisontal bevegelse med friksjon]{.eks-tittel}
 
-En kloss med masse $0.80 \, \mathrm{kg}$ har en startfart på $2.0 \, \mathrm{m/s}$ og blir flyttet med en horisontal kraft på $8.0 \, \mathrm{N}$. Friksjonskraften som virker mot bevegelsen er $5.6 \, \mathrm{N}$, og etter å ha blitt flyttet $2.0 \, \mathrm{m}$ får klossen en fart på $4.0 \, \mathrm{m/s}$.
+En kloss med masse $0.80\ \mathrm{kg}$ har en startfart på $2.0\ \mathrm{m/s}$ og blir flyttet med en horisontal kraft på $8.0\ \mathrm{N}$. Friksjonskraften som virker mot bevegelsen er $5.6\ \mathrm{N}$, og etter å ha blitt flyttet $2.0\ \mathrm{m}$ får klossen en fart på $4.0\ \mathrm{m/s}$.
 
 ::: {.losning}
 **Del 1: Endringen i kinetisk energi**\
-*Metode:* Kinetisk energi $E_\text{K}$ beregnes med formelen $E_\text{K} = \frac{1}{2} m v^2$. Endringen i kinetisk energi $\Delta E_\text{K}$ er forskjellen mellom slutt- og startenergien: $$E_\text{K}^{\text{start}} = \frac{1}{2} \cdot 0.80 \, \mathrm{kg} \cdot (2.0 \, \mathrm{m/s})^2 = \frac{1}{2} \cdot 0.8 \cdot 4 = 1.6 \, \mathrm{J}$$ $$E_\text{K}^{\text{slutt}} = \frac{1}{2} \cdot 0.80 \, \mathrm{kg} \cdot (4.0 \, \mathrm{m/s})^2 = \frac{1}{2} \cdot 0.8 \cdot 16 = 6.4 \, \mathrm{J}$$ Endringen i kinetisk energi er: $$\Delta E_\text{K} = E_\text{K}^{\text{slutt}} - E_\text{K}^{\text{start}} = 6.4 \, \mathrm{J} - 1.6 \, \mathrm{J} = \underline{\underline{4.8 \, \mathrm{J}}}$$
+*Metode:* Kinetisk energi $E_\text{K}$ beregnes med formelen $E_\text{K} = \frac{1}{2} m v^2$. Endringen i kinetisk energi $\Delta E_\text{K}$ er forskjellen mellom slutt- og startenergien: $$E_\text{K}^{\text{start}} = \frac{1}{2} \cdot 0.80\ \mathrm{kg} \cdot (2.0\ \mathrm{m/s})^2 = \frac{1}{2} \cdot 0.8 \cdot 4 = 1.6\ \mathrm{J}$$ $$E_\text{K}^{\text{slutt}} = \frac{1}{2} \cdot 0.80\ \mathrm{kg} \cdot (4.0\ \mathrm{m/s})^2 = \frac{1}{2} \cdot 0.8 \cdot 16 = 6.4\ \mathrm{J}$$ Endringen i kinetisk energi er: $$\Delta E_\text{K} = E_\text{K}^{\text{slutt}} - E_\text{K}^{\text{start}} = 6.4\ \mathrm{J} - 1.6\ \mathrm{J} = \underline{\underline{4.8\ \mathrm{J}}}$$
 
 **Del 2: Arbeid utført på klossen**\
-*Metode:* Arbeid $W$ er definert som kraft ganger forflytning, men i dette tilfellet må vi ta hensyn til både den horisontale kraften og friksjonskraften som virker mot bevegelsen. Det totale arbeidet $W$ kan beregnes som summen av arbeidet utført av begge kreftene: $$W_{\text{totalt}} = W_{\text{kraft}} + W_{\text{friksjon}} = F \cdot s - F_{\text{friksjon}} \cdot s$$ Her er kraften $F = 8.0 \, \mathrm{N}$, friksjonskraften $F_{\text{friksjon}} = 5.6 \, \mathrm{N}$, og forflytningen $d = 2.0 \, \mathrm{m}$: $$W_{\text{totalt}} = 8.0 \, \mathrm{N} \cdot 2.0 \, \mathrm{m} - 5.6 \, \mathrm{N} \cdot 2.0 \, \mathrm{m} = 16.0 \, \mathrm{J} - 11.2 \, \mathrm{J} = \underline{\underline{4.8 \, \mathrm{J}}}$$
+*Metode:* Arbeid $W$ er definert som kraft ganger forflytning, men i dette tilfellet må vi ta hensyn til både den horisontale kraften og friksjonskraften som virker mot bevegelsen. Det totale arbeidet $W$ kan beregnes som summen av arbeidet utført av begge kreftene: $$W_{\text{totalt}} = W_{\text{kraft}} + W_{\text{friksjon}} = F \cdot s - F_{\text{friksjon}} \cdot s$$ Her er kraften $F = 8.0\ \mathrm{N}$, friksjonskraften $F_{\text{friksjon}} = 5.6\ \mathrm{N}$, og forflytningen $s = 2.0\ \mathrm{m}$: $$W_{\text{totalt}} = 8.0\ \mathrm{N} \cdot 2.0\ \mathrm{m} - 5.6\ \mathrm{N} \cdot 2.0\ \mathrm{m} = 16.0\ \mathrm{J} - 11.2\ \mathrm{J} = \underline{\underline{4.8\ \mathrm{J}}}$$
 :::
 :::
 
 ::: {.oppgave tittel="Kinetisk energi"}
 [Kinetisk energi]{.oppg-tittel}
 
-a)  En bil med masse $m = 1200\,\mathrm{kg}$ kjører i $50\,\mathrm{km}\,\mathrm{h}^{-1}$. Finn den kinetiske energien til bilen.
+a)  En bil med masse $m = 1.2\cdot10^{3}\ \mathrm{kg}$ kjører i $50\ \mathrm{km}\,\mathrm{h}^{-1}$. Finn den kinetiske energien til bilen.
 
-b)  Finn den kinetiske energien når bilen kjører i $100\,\mathrm{km}\,\mathrm{h}^{-1}$. Hvor mange ganger større er den? Forklar ved hjelp av formelen for $E_\text{K}$.
+b)  Finn den kinetiske energien når bilen kjører i $100\ \mathrm{km}\,\mathrm{h}^{-1}$. Hvor mange ganger større er den? Forklar ved hjelp av formelen for $E_\text{K}$.
 
-c)  En sprinter med masse $70\,\mathrm{kg}$ løper med fart $10\,\mathrm{m}\,\mathrm{s}^{-1}$, og en geværkule med masse $10\,\mathrm{g}$ har fart $900\,\mathrm{m}\,\mathrm{s}^{-1}$. Hvem har mest kinetisk energi?
+c)  En sprinter med masse $70\ \mathrm{kg}$ løper med fart $10\ \mathrm{m}\,\mathrm{s}^{-1}$, og en geværkule med masse $10\ \mathrm{g}$ har fart $900\ \mathrm{m}\,\mathrm{s}^{-1}$. Hvem har mest kinetisk energi?
 
 ::: {.fasit}
-a) $1.2\cdot 10^{2}\,\mathrm{kJ}$ · b) $463\,\mathrm{kJ}$
+a) $1.2\cdot 10^{2}\ \mathrm{kJ}$ · b) $4.6\cdot 10^{2}\ \mathrm{kJ}$ · c) geværkula ($4.1\ \mathrm{kJ}$ mot $3.5\ \mathrm{kJ}$)
+<!-- tillegg: Claude: notasjon, standardform for massen, b) 463 → 4.6·10² kJ (gjeldende siffer), fasit for c) lagt til -->
 :::
 
 :::
@@ -115,7 +116,7 @@ a) $1.2\cdot 10^{2}\,\mathrm{kJ}$ · b) $463\,\mathrm{kJ}$
 ::: {.oppgave tittel="Kasse som sklir til ro"}
 [Kasse som sklir til ro]{.oppg-tittel}
 
-En kasse med masse $m = 20\,\mathrm{kg}$ sklir bortover et gulv med startfart $v_0 = 3.0\,\mathrm{m}\,\mathrm{s}^{-1}$. Den eneste kraften som bremser kassen, er friksjonskraften $R = 40\,\mathrm{N}$.
+En kasse med masse $m = 20\ \mathrm{kg}$ sklir bortover et gulv med startfart $v_0 = 3.0\ \mathrm{m}\,\mathrm{s}^{-1}$. Den eneste kraften som bremser kassen, er friksjonskraften $R = 40\ \mathrm{N}$.
 
 a)  Hvor stor er endringen i kinetisk energi fra kassen begynner å skli til den står stille?
 
@@ -124,7 +125,7 @@ b)  Bruk arbeid-energi-setningen til å finne hvor langt kassen sklir før den s
 c)  Hvor langt ville kassen skli dersom startfarten var dobbelt så stor?
 
 ::: {.fasit}
-a) $-90\,\mathrm{J}$ · b) $2.3\,\mathrm{m}$ · c) $9.0\,\mathrm{m}$
+a) $-90\ \mathrm{J}$ · b) $2.3\ \mathrm{m}$ · c) $9.0\ \mathrm{m}$
 :::
 
 :::
@@ -149,7 +150,7 @@ For å løfte en masse $m$ en høyde $h$ i tyngdefeltet uten akselerasjon, må l
 
 ::: {.callout-note title="Definisjon: Gravitasjonspotensiell energi"}
 
-Gravitasjonspotensiell energi for en masse $m$ i høyde $h$ over et valgt nullnivå er: $$E_p = m\mathrm{g}h$$ $\mathrm{g} = 9.81\,\mathrm{m}\,\mathrm{s}^{-2}$ er tyngdeakselerasjonen, og $h$ måles fra et fritt valgt nullnivå.
+Gravitasjonspotensiell energi for en masse $m$ i høyde $h$ over et valgt nullnivå er: $$E_p = m\mathrm{g}h$$ $\mathrm{g} = 9.81\ \mathrm{m}\,\mathrm{s}^{-2}$ er tyngdeakselerasjonen, og $h$ måles fra et fritt valgt nullnivå.
 
 :::
 
@@ -170,7 +171,7 @@ Den elastiske potensielle energien lagret i en fjær med fjærkonstant $k$ og ko
 ::: {.oppgave tittel="Potensiell energi og nullnivå"}
 [Potensiell energi og nullnivå]{.oppg-tittel}
 
-En bok med masse $m = 1.2\,\mathrm{kg}$ ligger på en hylle $1.8\,\mathrm{m}$ over gulvet. Rett under hylla står et bord som er $0.75\,\mathrm{m}$ høyt.
+En bok med masse $m = 1.2\ \mathrm{kg}$ ligger på en hylle $1.8\ \mathrm{m}$ over gulvet. Rett under hylla står et bord som er $0.75\ \mathrm{m}$ høyt.
 
 a)  Finn den potensielle energien til boka når vi velger gulvet som nullnivå.
 
@@ -179,7 +180,7 @@ b)  Finn den potensielle energien til boka når vi velger bordplata som nullniv�
 c)  Svarene i a) og b) er forskjellige. Er det et problem? Forklar hva det er som faktisk betyr noe når vi regner med potensiell energi.
 
 ::: {.fasit}
-a) $21\,\mathrm{J}$ · b) $12\,\mathrm{J}$
+a) $21\ \mathrm{J}$ · b) $12\ \mathrm{J}$
 :::
 
 :::
@@ -187,14 +188,14 @@ a) $21\,\mathrm{J}$ · b) $12\,\mathrm{J}$
 ::: {.oppgave tittel="Energi i en fjær"}
 [Energi i en fjær]{.oppg-tittel}
 
-En fjær med fjærkonstant $k = 250\,\mathrm{N}\,\mathrm{m}^{-1}$ strekkes $x = 20\,\mathrm{cm}$ fra likevektsstillingen.
+En fjær med fjærkonstant $k = 250\ \mathrm{N}\,\mathrm{m}^{-1}$ strekkes $x = 20\ \mathrm{cm}$ fra likevektsstillingen.
 
 a)  Hvor mye elastisk potensiell energi er lagret i fjæra?
 
-b)  Hvor mye må fjæra strekkes for å lagre $20\,\mathrm{J}$?
+b)  Hvor mye må fjæra strekkes for å lagre $20\ \mathrm{J}$?
 
 ::: {.fasit}
-a) $5.0\,\mathrm{J}$ · b) $0.40\,\mathrm{m}$
+a) $5.0\ \mathrm{J}$ · b) $0.40\ \mathrm{m}$
 :::
 
 :::

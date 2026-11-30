@@ -147,7 +147,8 @@ Radium-226 ($Z = 88$) henfaller med alfastråling. Skriv reaksjonslikningen. (Gr
 Tsjernobyl-ulykken skjedde i 1986. Hvor stor andel av cesium-137 fra nedfallet er igjen i 2026? Hvor lenge må vi vente til bare 10 % er igjen?
 
 ::: {.fasit}
-$0.40$ · $100\ \text{år}$
+$0.40$ · $1.0\cdot10^{2}\ \text{år}$
+<!-- tillegg: Claude: notasjon, 100 år → 1.0·10² år (standardform, to gjeldende siffer) -->
 :::
 :::
 
