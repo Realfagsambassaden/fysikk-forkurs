@@ -28,7 +28,7 @@ La oss ta et eksempel for å illustrere framgangsmåten.
 ::: {.eksempel}
 [Eksempel: Trafikklys]{.eks-tittel}
 
-Et trafikklys med masse $m = 50\,\mathrm{kg}$ henger i to like lange snorer som danner vinkel $\alpha = 30°$ med horisontalplanet (se figuren under). Finn snorkraften $S$ i hver snor.
+Et trafikklys med masse $m = 50\ \mathrm{kg}$ henger i to like lange snorer som danner vinkel $\alpha = 30°$ med horisontalplanet (se figuren under). Finn snorkraften $S$ i hver snor.
 
 ::: center
 ![](../../bilder/figurer/k6-01-ec0033846534.svg){.tikz-fig style="width:331px"}
@@ -52,16 +52,16 @@ Et trafikklys med masse $m = 50\,\mathrm{kg}$ henger i to like lange snorer som 
 \end{aligned}$$
 
 **5. Løs for $S$:** $$S = \frac{m\mathrm{g}}{2\sin\alpha}
-    = \frac{50\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}}{2\cdot\sin 30°}
-    = 490.5\,\mathrm{N}
-    \approx \underline{\underline{4.9\cdot 10^{2}\,\mathrm{N}}}$$ Merk at $\sin 30° = \tfrac{1}{2}$, så snorkraften er nøyaktig lik tyngdekraften. En lavere vinkel $\alpha$ ville krevd *større* snorkraft — derav det kjente rådet om ikke å henge noe i nær-horisontale snorer.
+    = \frac{50\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}}{2\cdot\sin 30°}
+    = 490.5\ \mathrm{N}
+    \approx \underline{\underline{4.9\cdot 10^{2}\ \mathrm{N}}}$$ Merk at $\sin 30° = \tfrac{1}{2}$, så snorkraften er nøyaktig lik tyngdekraften. En lavere vinkel $\alpha$ ville krevd *større* snorkraft — derav det kjente rådet om ikke å henge noe i nær-horisontale snorer.
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Lampe i to ulike snorer]{.eks-tittel}
 
-En lampe med masse $m = 6.0\,\mathrm{kg}$ henger i ro i to snorer festet i taket. Snor 1 danner vinkelen $\alpha_1 = 30^\circ$ med horisontalen, og snor 2 danner vinkelen $\alpha_2 = 60^\circ$ med horisontalen (se figuren).
+En lampe med masse $m = 6.0\ \mathrm{kg}$ henger i ro i to snorer festet i taket. Snor 1 danner vinkelen $\alpha_1 = 30^\circ$ med horisontalen, og snor 2 danner vinkelen $\alpha_2 = 60^\circ$ med horisontalen (se figuren).
 
 a)  Tegn kreftene som virker på lampa.
 
@@ -94,14 +94,14 @@ c)  Finn snorkreftene $S_1$ og $S_2$.
 
 **c)** Fra $x$-likningen får vi $S_2$ uttrykt ved $S_1$: $$S_2 = S_1\,\frac{\cos 30^\circ}{\cos 60^\circ} = S_1\cdot\frac{0.866}{0.500} = 1.732\,S_1$$ Dette setter vi inn i $y$-likningen: $$S_1\cdot 0.500 + 1.732\,S_1\cdot 0.866 = m\mathrm{g}
     \quad\Longrightarrow\quad
-    2.00\,S_1 = 6.0\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2} = 58.86\,\mathrm{N}$$ $$S_1 = \frac{58.86\,\mathrm{N}}{2.00} = 29.43\,\mathrm{N} \approx \underline{\underline{29\,\mathrm{N}}}$$ $$S_2 = 1.732\cdot29.43\,\mathrm{N} = 50.97\,\mathrm{N} \approx \underline{\underline{51\,\mathrm{N}}}$$ Den bratteste snora (snor 2) bærer mest av lampas tyngde.
+    2.00\,S_1 = 6.0\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2} = 58.86\ \mathrm{N}$$ $$S_1 = \frac{58.86\ \mathrm{N}}{2.00} = 29.43\ \mathrm{N} \approx \underline{\underline{29\ \mathrm{N}}}$$ $$S_2 = 1.732\cdot29.43\ \mathrm{N} = 50.97\ \mathrm{N} \approx \underline{\underline{51\ \mathrm{N}}}$$ Den bratteste snora (snor 2) bærer mest av lampas tyngde.
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Bil trukket opp en bakke]{.eks-tittel}
 
-En vinsj trekker en bil med masse $m = 1200\,\mathrm{kg}$ opp en bakke med *konstant fart*. Bakken har helningsvinkel $\theta = 20^\circ$, og wiren fra vinsjen er parallell med bakken. Vi ser bort fra friksjon og luftmotstand.
+En vinsj trekker en bil med masse $m = 1200\ \mathrm{kg}$ opp en bakke med *konstant fart*. Bakken har helningsvinkel $\theta = 20^\circ$, og wiren fra vinsjen er parallell med bakken. Vi ser bort fra friksjon og luftmotstand.
 
 a)  Tegn kreftene som virker på bilen.
 
@@ -129,16 +129,16 @@ Når bakken er skrå, lønner det seg å legge $x$-aksen *langs* bakken og $y$-a
 [Kreftene som virker på bilen. Tyngdekraften er dekomponert langs og vinkelrett på bakken (stiplet).]{.figurtekst}
 :::
 
-**b)** Vinkelrett på bakken ($y$-retning): $$\sum F_y = 0:\quad N - m\mathrm{g}\cos\theta = 0$$ $$N = m\mathrm{g}\cos\theta = 1200\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot\cos 20^\circ = 11062\,\mathrm{N} \approx \underline{\underline{1.1\cdot 10^{4}\,\mathrm{N}}}$$ Normalkraften er altså *mindre* enn tyngdekraften $m\mathrm{g} = 11772\,\mathrm{N}$, fordi bare komponenten $m\mathrm{g}\cos\theta$ presser bilen mot bakken.
+**b)** Vinkelrett på bakken ($y$-retning): $$\sum F_y = 0:\quad N - m\mathrm{g}\cos\theta = 0$$ $$N = m\mathrm{g}\cos\theta = 1200\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}\cdot\cos 20^\circ = 11062\ \mathrm{N} \approx \underline{\underline{1.1\cdot 10^{4}\ \mathrm{N}}}$$ Normalkraften er altså *mindre* enn tyngdekraften $m\mathrm{g} = 11772\ \mathrm{N}$, fordi bare komponenten $m\mathrm{g}\cos\theta$ presser bilen mot bakken.
 
-**c)** Langs bakken ($x$-retning): $$\sum F_x = 0:\quad S - m\mathrm{g}\sin\theta = 0$$ $$S = m\mathrm{g}\sin\theta = 1200\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot\sin 20^\circ = 4026\,\mathrm{N} \approx \underline{\underline{4.0\cdot 10^{3}\,\mathrm{N}}}$$ Wiren trenger altså bare å dra med omtrent en tredjedel av bilens tyngde. Svaret blir det samme om bilen står i ro, holdt fast av wiren, siden $\sum\vec{F} = \vec{0}$ i begge tilfeller.
+**c)** Langs bakken ($x$-retning): $$\sum F_x = 0:\quad S - m\mathrm{g}\sin\theta = 0$$ $$S = m\mathrm{g}\sin\theta = 1200\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}\cdot\sin 20^\circ = 4026\ \mathrm{N} \approx \underline{\underline{4.0\cdot 10^{3}\ \mathrm{N}}}$$ Wiren trenger altså bare å dra med omtrent en tredjedel av bilens tyngde. Svaret blir det samme om bilen står i ro, holdt fast av wiren, siden $\sum\vec{F} = \vec{0}$ i begge tilfeller.
 
 :::
 
 ::: {.oppgave tittel="Lampe i to snorer"}
 [Lampe i to snorer]{.oppg-tittel}
 
-En lampe med masse $m = 4.0\,\mathrm{kg}$ henger i ro i to snorer. Snor 1 går horisontalt inn til en vegg. Snor 2 går skrått opp til taket og danner vinkelen $\alpha = 40^\circ$ med horisontalen.
+En lampe med masse $m = 4.0\ \mathrm{kg}$ henger i ro i to snorer. Snor 1 går horisontalt inn til en vegg. Snor 2 går skrått opp til taket og danner vinkelen $\alpha = 40^\circ$ med horisontalen.
 
 a)  Tegn kreftene som virker på lampa.
 
@@ -147,7 +147,7 @@ b)  Finn snorkraften $S_2$ i den skrå snora. (Hint: se på kreftene i $y$-retni
 c)  Finn snorkraften $S_1$ i den horisontale snora.
 
 ::: {.fasit}
-b) $61\,\mathrm{N}$ · c) $47\,\mathrm{N}$
+b) $61\ \mathrm{N}$ · c) $47\ \mathrm{N}$
 :::
 
 :::

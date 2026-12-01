@@ -45,7 +45,7 @@ Et legeme med masse $m$ flyter i vann. Det fortrengte volumet er den delen av le
 ::: {.eksempel}
 [Eksempel: Stein i vann]{.eks-tittel}
 
-Du holder en stein i en snor, slik at steinen henger i ro helt under vann. Steinen har masse $m = 5.4\,\mathrm{kg}$ og volum $V = 2.0\,\mathrm{L}$.
+Du holder en stein i en snor, slik at steinen henger i ro helt under vann. Steinen har masse $m = 5.4\ \mathrm{kg}$ og volum $V = 2.0\ \mathrm{L}$.
 
 a)  Tegn kreftene som virker på steinen.
 
@@ -65,9 +65,9 @@ c)  Finn snorkraften $S$. Sammenlign med snorkraften som trengs for å holde ste
 [Kreftene som virker på steinen. $\vec{G}$ og $\vec{F}_{\textrm{B}}$ angriper begge i sentrum av steinen (prikken). Pilene er flyttet ut til hver sin side langs den stiplede linjen, slik at de ikke tegnes oppå hverandre.]{.figurtekst}
 :::
 
-**b)** Steinen er helt under vann, så det fortrengte volumet er hele steinens volum, $V_\text{f} = 2.0\,\mathrm{L} = 2.0\cdot 10^{-3}\,\mathrm{m}^{3}$: $$F_{\textrm{B}} = \rho_v\mathrm{g}V_\text{f} = 1000\,\mathrm{kg}\,\mathrm{m}^{-3}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2}\cdot2.0\cdot 10^{-3}\,\mathrm{m}^{3} = 19.6\,\mathrm{N} \approx \underline{\underline{20\,\mathrm{N}}}$$
+**b)** Steinen er helt under vann, så det fortrengte volumet er hele steinens volum, $V_\text{f} = 2.0\ \mathrm{L} = 2.0\cdot 10^{-3}\ \mathrm{m}^{3}$: $$F_{\textrm{B}} = \rho_v\mathrm{g}V_\text{f} = 1000\ \mathrm{kg}\,\mathrm{m}^{-3}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2}\cdot2.0\cdot 10^{-3}\ \mathrm{m}^{3} = 19.6\ \mathrm{N} \approx \underline{\underline{20\ \mathrm{N}}}$$
 
-**c)** Steinen er i ro, så $\sum F = 0$. Med positiv retning oppover: $$S + F_{\textrm{B}} - G = 0 \quad\implies\quad S = G - F_{\textrm{B}}$$ Tyngdekraften er $G = m\mathrm{g} = 5.4\,\mathrm{kg}\cdot9.81\,\mathrm{m}\,\mathrm{s}^{-2} = 53.0\,\mathrm{N}$, så $$S = 53.0\,\mathrm{N} - 19.6\,\mathrm{N} = 33.4\,\mathrm{N} \approx \underline{\underline{33\,\mathrm{N}}}$$ I lufta må snora holde hele tyngden, $53\,\mathrm{N}$ (oppdriften i luft er så liten at vi kan se bort fra den). Under vann trenger snora bare å holde $33\,\mathrm{N}$. Derfor føles steiner lettere når vi løfter dem under vann.
+**c)** Steinen er i ro, så $\sum F = 0$. Med positiv retning oppover: $$S + F_{\textrm{B}} - G = 0 \quad\implies\quad S = G - F_{\textrm{B}}$$ Tyngdekraften er $G = m\mathrm{g} = 5.4\ \mathrm{kg}\cdot9.81\ \mathrm{m}\,\mathrm{s}^{-2} = 53.0\ \mathrm{N}$, så $$S = 53.0\ \mathrm{N} - 19.6\ \mathrm{N} = 33.4\ \mathrm{N} \approx \underline{\underline{33\ \mathrm{N}}}$$ I lufta må snora holde hele tyngden, $53\ \mathrm{N}$ (oppdriften i luft er så liten at vi kan se bort fra den). Under vann trenger snora bare å holde $33\ \mathrm{N}$. Derfor føles steiner lettere når vi løfter dem under vann.
 
 :::
 
@@ -87,7 +87,7 @@ Når et legeme flyter i ro på overflaten, er bare en del av det under væsken. 
 
 ::: {.callout-important title="Merk: Stål flyter ikke i vann — men et stålskip gjør det!"}
 
-Stål har tetthet $\rho \approx 7850\,\mathrm{kg}\,\mathrm{m}^{-3}$, langt høyere enn vann. Likevel flyter et skip laget av stål, fordi *skipet som helhet* — stål pluss luft inni — har en gjennomsnittlig tetthet *lavere* enn vann. Det er den totale massen delt på det totale volumet som avgjør.
+Stål har tetthet $\rho \approx 7850\ \mathrm{kg}\,\mathrm{m}^{-3}$, langt høyere enn vann. Likevel flyter et skip laget av stål, fordi *skipet som helhet* — stål pluss luft inni — har en gjennomsnittlig tetthet *lavere* enn vann. Det er den totale massen delt på det totale volumet som avgjør.
 
 :::
 
@@ -100,14 +100,14 @@ Et isfjell flyter i sjøen. Hvor stor andel av isfjellet ligger under vann? Bruk
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Isfjellet flyter i ro, så oppdriftskraften er like stor som tyngdekraften: $$F_{\textrm{B}} = G$$ La $V$ være hele volumet til isfjellet og $V_\text{f}$ volumet som er under vann. Vi setter inn uttrykkene for $F_{\textrm{B}}$ og $G$: $$\rho_\text{sjø}\,\mathrm{g}\,V_\text{f} = \rho_\text{is}\,\mathrm{g}\,V$$ Vi deler på $\mathrm{g}$ og på $V$ på begge sider og får $$\frac{V_\text{f}}{V} = \frac{\rho_\text{is}}{\rho_\text{sjø}} = \frac{0.92\cdot 10^{3}\,\mathrm{kg}\,\mathrm{m}^{-3}}{1.03\cdot 10^{3}\,\mathrm{kg}\,\mathrm{m}^{-3}} = 0.893 \approx \underline{\underline{89\,\%}}$$ Omtrent ni tideler av isfjellet ligger altså under vann, og bare én tidel stikker opp. Det er derfor vi sier at noe bare er «toppen av isfjellet».
+Isfjellet flyter i ro, så oppdriftskraften er like stor som tyngdekraften: $$F_{\textrm{B}} = G$$ La $V$ være hele volumet til isfjellet og $V_\text{f}$ volumet som er under vann. Vi setter inn uttrykkene for $F_{\textrm{B}}$ og $G$: $$\rho_\text{sjø}\,\mathrm{g}\,V_\text{f} = \rho_\text{is}\,\mathrm{g}\,V$$ Vi deler på $\mathrm{g}$ og på $V$ på begge sider og får $$\frac{V_\text{f}}{V} = \frac{\rho_\text{is}}{\rho_\text{sjø}} = \frac{0.92\cdot 10^{3}\ \mathrm{kg}\,\mathrm{m}^{-3}}{1.03\cdot 10^{3}\ \mathrm{kg}\,\mathrm{m}^{-3}} = 0.893 \approx \underline{\underline{89\ \%}}$$ Omtrent ni tideler av isfjellet ligger altså under vann, og bare én tidel stikker opp. Det er derfor vi sier at noe bare er «toppen av isfjellet».
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Oppdrift på en båt]{.eks-tittel}
 
-En båt har et volum på $V = 9.0 \, \mathrm{m}^3$, og $12\%$ av dette volumet er under vann.
+En båt har et volum på $V = 9.0\ \mathrm{m}^3$, og $12\%$ av dette volumet er under vann.
 
 a)  Hva er oppdriftskraften på båten?
 
@@ -117,16 +117,16 @@ b)  Hva er massen til båten?
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-**a)** Volumet av vann som fortrenges er: $$V_\text{f} = 0.12 \cdot V = 0.12 \cdot 9.0 \, \mathrm{m}^3 = 1.08 \, \mathrm{m}^3.$$ Oppdriftskraften beregnes ved å bruke formelen for oppdrift: $$F_{\textrm{B}} = \rho_v \mathrm{g} V_\text{f} = 1000 \, \mathrm{kg/m}^3 \cdot 9.81 \, \mathrm{m/s}^2 \cdot 1.08 \, \mathrm{m}^3 = 10594.8 \, \mathrm{N} \approx \underline{\underline{11 \, \mathrm{kN}}}.$$
+**a)** Volumet av vann som fortrenges er: $$V_\text{f} = 0.12 \cdot V = 0.12 \cdot 9.0\ \mathrm{m}^3 = 1.08\ \mathrm{m}^3.$$ Oppdriftskraften beregnes ved å bruke formelen for oppdrift: $$F_{\textrm{B}} = \rho_v \mathrm{g} V_\text{f} = 1000\ \mathrm{kg/m}^3 \cdot 9.81\ \mathrm{m/s}^2 \cdot 1.08\ \mathrm{m}^3 = 10594.8\ \mathrm{N} \approx \underline{\underline{11\ \mathrm{kN}}}.$$
 
-**b)** Når båten flyter, er oppdriftskraften lik tyngdekraften på båten: $$F_{\textrm{B}} = G = m \mathrm{g}.$$ Vi løser for massen $m$: $$m = \frac{F_{\textrm{B}}}{\mathrm{g}} = \frac{10594.8 \, \mathrm{N}}{9.81 \, \mathrm{m/s}^2} = 1080 \, \mathrm{kg} \approx \underline{\underline{1.1 \cdot 10^3 \, \mathrm{kg}}}.$$ Legg merke til at båtens masse er lik massen til vannet den fortrenger, $\rho_v V_\text{f} = 1080\,\mathrm{kg}$. Det er nettopp det Arkimedes’ lov sier.
+**b)** Når båten flyter, er oppdriftskraften lik tyngdekraften på båten: $$F_{\textrm{B}} = G = m \mathrm{g}.$$ Vi løser for massen $m$: $$m = \frac{F_{\textrm{B}}}{\mathrm{g}} = \frac{10594.8\ \mathrm{N}}{9.81\ \mathrm{m/s}^2} = 1080\ \mathrm{kg} \approx \underline{\underline{1.1 \cdot 10^3\ \mathrm{kg}}}.$$ Legg merke til at båtens masse er lik massen til vannet den fortrenger, $\rho_v V_\text{f} = 1080\ \mathrm{kg}$. Det er nettopp det Arkimedes’ lov sier.
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Stein, båt og basseng]{.eks-tittel}
 
-En liten båt flyter i et basseng. I båten ligger en stein med masse $m_\text{s} = 3.0\,\mathrm{kg}$ og massetetthet $\rho_\text{s} = 2.5\cdot 10^{3}\,\mathrm{kg}\,\mathrm{m}^{-3}$. Vannflaten i bassenget har areal $A = 2.0\,\mathrm{m}^{2}$. Du tar steinen ut av båten og slipper den ned i bassenget, der den synker til bunnen (se figuren).
+En liten båt flyter i et basseng. I båten ligger en stein med masse $m_\text{s} = 3.0\ \mathrm{kg}$ og massetetthet $\rho_\text{s} = 2.5\cdot 10^{3}\ \mathrm{kg}\,\mathrm{m}^{-3}$. Vannflaten i bassenget har areal $A = 2.0\ \mathrm{m}^{2}$. Du tar steinen ut av båten og slipper den ned i bassenget, der den synker til bunnen (se figuren).
 
 Når står vannet høyest i bassenget: når steinen ligger i båten, eller når steinen ligger på bunnen av bassenget?
 
@@ -150,11 +150,11 @@ Båten fortrenger like mye vann på grunn av sin egen masse i begge tilfellene. 
 
 **a)** Når steinen ligger i båten, flyter båten og steinen sammen. Da er oppdriftskraften lik tyngden: $F_{\textrm{B}} = G$. Den ekstra oppdriftskraften som trengs for å bære steinen, er lik tyngden av steinen: $$\rho_v\mathrm{g}V_1 = m_\text{s}\mathrm{g}
     \quad\implies\quad
-    V_1 = \frac{m_\text{s}}{\rho_v} = \frac{3.0\,\mathrm{kg}}{1.0\cdot 10^{3}\,\mathrm{kg}\,\mathrm{m}^{-3}} = \underline{\underline{3.0\cdot 10^{-3}\,\mathrm{m}^{3}}}$$ Båten må altså fortrenge vann med *samme masse* som steinen, $3.0\,\mathrm{L}$.
+    V_1 = \frac{m_\text{s}}{\rho_v} = \frac{3.0\ \mathrm{kg}}{1.0\cdot 10^{3}\ \mathrm{kg}\,\mathrm{m}^{-3}} = \underline{\underline{3.0\cdot 10^{-3}\ \mathrm{m}^{3}}}$$ Båten må altså fortrenge vann med *samme masse* som steinen, $3.0\ \mathrm{L}$.
 
-**b)** Når steinen ligger på bunnen, fortrenger den bare sitt eget volum: $$V_2 = \frac{m_\text{s}}{\rho_\text{s}} = \frac{3.0\,\mathrm{kg}}{2.5\cdot 10^{3}\,\mathrm{kg}\,\mathrm{m}^{-3}} = \underline{\underline{1.2\cdot 10^{-3}\,\mathrm{m}^{3}}}$$ Det er bare $1.2\,\mathrm{L}$, fordi steinen har større massetetthet enn vann.
+**b)** Når steinen ligger på bunnen, fortrenger den bare sitt eget volum: $$V_2 = \frac{m_\text{s}}{\rho_\text{s}} = \frac{3.0\ \mathrm{kg}}{2.5\cdot 10^{3}\ \mathrm{kg}\,\mathrm{m}^{-3}} = \underline{\underline{1.2\cdot 10^{-3}\ \mathrm{m}^{3}}}$$ Det er bare $1.2\ \mathrm{L}$, fordi steinen har større massetetthet enn vann.
 
-**c)** Når et volum $V$ vann blir fortrengt, stiger vannflaten med $\Delta h = V/A$. Forskjellen i vannstand er derfor $$\Delta h = \frac{V_1 - V_2}{A} = \frac{3.0\cdot 10^{-3}\,\mathrm{m}^{3} - 1.2\cdot 10^{-3}\,\mathrm{m}^{3}}{2.0\,\mathrm{m}^{2}} = 9.0\cdot 10^{-4}\,\mathrm{m} = \underline{\underline{0.90\,\mathrm{mm}}}$$ Vannet står altså **høyest når steinen ligger i båten**. Når du slipper steinen ned i bassenget, synker vannstanden litt. Grunnen er at en flytende stein må fortrenge vann med like stor *masse* som seg selv, mens en stein på bunnen bare fortrenger vann med like stort *volum* som seg selv.
+**c)** Når et volum $V$ vann blir fortrengt, stiger vannflaten med $\Delta h = V/A$. Forskjellen i vannstand er derfor $$\Delta h = \frac{V_1 - V_2}{A} = \frac{3.0\cdot 10^{-3}\ \mathrm{m}^{3} - 1.2\cdot 10^{-3}\ \mathrm{m}^{3}}{2.0\ \mathrm{m}^{2}} = 9.0\cdot 10^{-4}\ \mathrm{m} = \underline{\underline{0.90\ \mathrm{mm}}}$$ Vannet står altså **høyest når steinen ligger i båten**. Når du slipper steinen ned i bassenget, synker vannstanden litt. Grunnen er at en flytende stein må fortrenge vann med like stor *masse* som seg selv, mens en stein på bunnen bare fortrenger vann med like stort *volum* som seg selv.
 
 :::
 
@@ -170,7 +170,7 @@ Et tverrsnitt av en flyvinge kalles en *vingeprofil* (på engelsk *airfoil*). Pr
 [Tverrsnitt av en flyvinge med strømlinjer. Lufta strømmer fortere over vingen enn under (strømlinjene ligger tettere), og trykket over vingen blir lavere enn trykket under. Trykkforskjellen gir en netto kraft oppover: løftet $\vec{F}_\text{L}$.]{.figurtekst}
 :::
 
-Akkurat som for oppdriftskraften får vi altså en netto kraft oppover, fordi lufta presser hardere på undersiden enn på oversiden. Denne kraften kalles *løftet* $F_\text{L}$ (L for det engelske *lift*). Er trykkforskjellen $\Delta p = p_\text{under} - p_\text{over}$ og vingearealet $A$, er løftet omtrent $$F_\text{L} \approx \Delta p \cdot A$$ Trykkforskjellen trenger ikke være stor. Et lite fly med masse $1.0\cdot 10^{3}\,\mathrm{kg}$ og vingeareal $16\,\mathrm{m}^{2}$ holdes oppe i jevn flukt når $F_\text{L} = G$. Det gir $\Delta p = m\mathrm{g}/A = 9.81\cdot 10^{3}\,\mathrm{N}/16\,\mathrm{m}^{2} \approx 6.1\cdot 10^{2}\,\mathrm{Pa}$. Det er under én prosent av lufttrykket!
+Akkurat som for oppdriftskraften får vi altså en netto kraft oppover, fordi lufta presser hardere på undersiden enn på oversiden. Denne kraften kalles *løftet* $F_\text{L}$ (L for det engelske *lift*). Er trykkforskjellen $\Delta p = p_\text{under} - p_\text{over}$ og vingearealet $A$, er løftet omtrent $$F_\text{L} \approx \Delta p \cdot A$$ Trykkforskjellen trenger ikke være stor. Et lite fly med masse $1.0\cdot 10^{3}\ \mathrm{kg}$ og vingeareal $16\ \mathrm{m}^{2}$ holdes oppe i jevn flukt når $F_\text{L} = G$. Det gir $\Delta p = m\mathrm{g}/A = 9.81\cdot 10^{3}\ \mathrm{N}/16\ \mathrm{m}^{2} \approx 6.1\cdot 10^{2}\ \mathrm{Pa}$. Det er under én prosent av lufttrykket!
 
 ::: {.callout-important title="Merk: En vanlig misforståelse"}
 
@@ -189,7 +189,7 @@ En *propell* virker på samme måte. Hvert propellblad er en liten vinge som rot
 ::: {.oppgave tittel="Er kronen av gull?"}
 [Er kronen av gull?]{.oppg-tittel}
 
-Ifølge en gammel fortelling fikk Arkimedes i oppdrag av kongen å finne ut om en ny krone var laget av rent gull. Vi gjør et tilsvarende forsøk. En krone har masse $1.00\,\mathrm{kg}$. Vi henger kronen i en kraftmåler og senker den helt ned i vann. Mens kronen henger i ro under vann, viser kraftmåleren $9.15\,\mathrm{N}$.
+Ifølge en gammel fortelling fikk Arkimedes i oppdrag av kongen å finne ut om en ny krone var laget av rent gull. Vi gjør et tilsvarende forsøk. En krone har masse $1.00\ \mathrm{kg}$. Vi henger kronen i en kraftmåler og senker den helt ned i vann. Mens kronen henger i ro under vann, viser kraftmåleren $9.15\ \mathrm{N}$.
 
 a)  Tegn kreftene som virker på kronen mens den henger under vann.
 
@@ -199,8 +199,9 @@ c)  Finn volumet til kronen.
 
 d)  Finn massetettheten til kronen. Er den laget av rent gull?
 
+<!-- tillegg: Claude: notasjon v3 (hovedregelen gir tre gjeldende siffer: 0.66 → 0.660 N, 6.7 → 6.73·10⁻⁵ m³, 1.5 → 1.49·10⁴ kg/m³) -->
 ::: {.fasit}
-b) $0.66\,\mathrm{N}$ · c) $6.7\cdot 10^{-5}\,\mathrm{m}^{3}$ · d) $1.5\cdot 10^{4}\,\mathrm{kg}\,\mathrm{m}^{-3}$
+b) $0.660\ \mathrm{N}$ · c) $6.73\cdot 10^{-5}\ \mathrm{m}^{3}$ · d) $1.49\cdot 10^{4}\ \mathrm{kg}\,\mathrm{m}^{-3}$
 :::
 
 :::
@@ -208,7 +209,7 @@ b) $0.66\,\mathrm{N}$ · c) $6.7\cdot 10^{-5}\,\mathrm{m}^{3}$ · d) $1.5\cdot 1
 ::: {.oppgave tittel="Trekloss som flyter"}
 [Trekloss som flyter]{.oppg-tittel}
 
-En rektangulær trekloss er $20\,\mathrm{cm}$ lang, $10\,\mathrm{cm}$ bred og $10\,\mathrm{cm}$ høy. Treet har massetetthet $600\,\mathrm{kg}\,\mathrm{m}^{-3}$. Klossen legges i vann, der den flyter med den største flaten ned.
+En rektangulær trekloss er $20\ \mathrm{cm}$ lang, $10\ \mathrm{cm}$ bred og $10\ \mathrm{cm}$ høy. Treet har massetetthet $600\ \mathrm{kg}\,\mathrm{m}^{-3}$. Klossen legges i vann, der den flyter med den største flaten ned.
 
 a)  Finn massen til klossen.
 
@@ -219,7 +220,7 @@ c)  Hvor dypt stikker klossen ned i vannet?
 d)  Hvor stor masse kan du legge oppå klossen før den synker helt ned under vannflaten?
 
 ::: {.fasit}
-a) $1.2\,\mathrm{kg}$ · b) $60\,\%$ · c) $6.0\,\mathrm{cm}$ · d) $0.80\,\mathrm{kg}$
+a) $1.2\ \mathrm{kg}$ · b) $60\ \%$ · c) $6.0\ \mathrm{cm}$ · d) $0.80\ \mathrm{kg}$
 :::
 
 :::

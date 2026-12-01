@@ -46,21 +46,21 @@ Kraftmomentet er positivt når rotasjonen er mot klokken (positiv dreieretning),
 ::: {.eksempel}
 [Eksempel: Bolt og skiftenøkkel]{.eks-tittel}
 
-En skiftenøkkel med armlengde $\ell = 25\,\mathrm{cm}$ brukes til å stramme en bolt. En kraft $F = 80\,\mathrm{N}$ påføres vinkelrett på nøkkelskaftet. Beregn kraftmomentet om boltens sentrum.
+En skiftenøkkel med armlengde $\ell = 25\ \mathrm{cm}$ brukes til å stramme en bolt. En kraft $F = 80\ \mathrm{N}$ påføres vinkelrett på nøkkelskaftet. Beregn kraftmomentet om boltens sentrum.
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Siden kraften er vinkelrett på armen, er $\theta = 90^\circ$ og $\sin 90^\circ = 1$. Hele kraften står altså vinkelrett på armen, og $F\sin\theta = F$: $$\tau = \ell \cdot F\sin 90^\circ = \ell\cdot F = 0.25\,\mathrm{m} \cdot 80\,\mathrm{N}
-       = \underline{\underline{20\,\mathrm{N}\,\mathrm{m}}}$$
+Siden kraften er vinkelrett på armen, er $\theta = 90^\circ$ og $\sin 90^\circ = 1$. Hele kraften står altså vinkelrett på armen, og $F\sin\theta = F$: $$\tau = \ell \cdot F\sin 90^\circ = \ell\cdot F = 0.25\ \mathrm{m} \cdot 80\ \mathrm{N}
+       = \underline{\underline{20\ \mathrm{N}\,\mathrm{m}}}$$
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Tråkke på en sykkelpedal]{.eks-tittel}
 
-Pedalarmen på en sykkel har lengde $r = 0.17\,\mathrm{m}$, målt fra akselen til pedalen. Syklisten trår rett ned på pedalen med en kraft $F = 300\,\mathrm{N}$. Finn kraftmomentet om akselen når
+Pedalarmen på en sykkel har lengde $r = 0.17\ \mathrm{m}$, målt fra akselen til pedalen. Syklisten trår rett ned på pedalen med en kraft $F = 300\ \mathrm{N}$. Finn kraftmomentet om akselen når
 
 a)  pedalarmen er horisontal,
 
@@ -80,9 +80,9 @@ c)  pedalarmen peker rett ned.
 
 Vi bruker $\tau = r\cdot F\sin\theta$, der $\theta$ er vinkelen mellom $\vec{r}$ og $\vec{F}$, og $F\sin\theta$ er den delen av kraften som står vinkelrett på pedalarmen.
 
-**a)** Pedalarmen er horisontal og kraften peker rett ned, så $\theta = 90^\circ$ og $\sin 90^\circ = 1$. Hele kraften står vinkelrett på armen: $$\tau = r\cdot F\sin 90^\circ = 0.17\,\mathrm{m}\cdot300\,\mathrm{N}\cdot 1 = \underline{\underline{51\,\mathrm{N}\,\mathrm{m}}}$$
+**a)** Pedalarmen er horisontal og kraften peker rett ned, så $\theta = 90^\circ$ og $\sin 90^\circ = 1$. Hele kraften står vinkelrett på armen: $$\tau = r\cdot F\sin 90^\circ = 0.17\ \mathrm{m}\cdot300\ \mathrm{N}\cdot 1 = \underline{\underline{51\ \mathrm{N}\,\mathrm{m}}}$$
 
-**b)** Pedalarmen peker $60^\circ$ over horisontalen, og kraften peker rett ned. Vinkelen mellom $\vec{r}$ og $\vec{F}$ blir da $\theta = 60^\circ + 90^\circ = 150^\circ$ (se figuren under). Den delen av kraften som står vinkelrett på armen er $$F\sin 150^\circ = 300\,\mathrm{N}\cdot 0.50 = 150\,\mathrm{N},$$ og kraftmomentet blir $$\tau = r\cdot F\sin 150^\circ = 0.17\,\mathrm{m}\cdot150\,\mathrm{N} = 25.5\,\mathrm{N}\,\mathrm{m} \approx \underline{\underline{26\,\mathrm{N}\,\mathrm{m}}}$$
+**b)** Pedalarmen peker $60^\circ$ over horisontalen, og kraften peker rett ned. Vinkelen mellom $\vec{r}$ og $\vec{F}$ blir da $\theta = 60^\circ + 90^\circ = 150^\circ$ (se figuren under). Den delen av kraften som står vinkelrett på armen er $$F\sin 150^\circ = 300\ \mathrm{N}\cdot 0.50 = 150\ \mathrm{N},$$ og kraftmomentet blir $$\tau = r\cdot F\sin 150^\circ = 0.17\ \mathrm{m}\cdot150\ \mathrm{N} = 25.5\ \mathrm{N}\,\mathrm{m} \approx \underline{\underline{26\ \mathrm{N}\,\mathrm{m}}}$$
 
 ::: center
 ![](../../bilder/figurer/k6-09-b2c200d1e88f.svg){.tikz-fig style="width:214px"}
@@ -97,16 +97,16 @@ Vi bruker $\tau = r\cdot F\sin\theta$, der $\theta$ er vinkelen mellom $\vec{r}$
 ::: {.oppgave tittel="Dørhengsler"}
 [Dørhengsler]{.oppg-tittel}
 
-En dør er $90\,\mathrm{cm}$ bred. Du trykker vinkelrett på døren med en kraft på $15\,\mathrm{N}$.
+En dør er $90\ \mathrm{cm}$ bred. Du trykker vinkelrett på døren med en kraft på $15\ \mathrm{N}$.
 
-a)  Hva er kraftmomentet om hengslene når du trykker på kanten av døren (dvs. $90\,\mathrm{cm}$ fra hengslene)?
+a)  Hva er kraftmomentet om hengslene når du trykker på kanten av døren (dvs. $90\ \mathrm{cm}$ fra hengslene)?
 
-b)  Hva er kraftmomentet dersom du i stedet trykker på midten av døren ($45\,\mathrm{cm}$ fra hengslene)?
+b)  Hva er kraftmomentet dersom du i stedet trykker på midten av døren ($45\ \mathrm{cm}$ fra hengslene)?
 
 c)  Hva skjer med kraften som trengs for å oppnå det samme momentet dersom armen halveres?
 
 ::: {.fasit}
-a) $14\,\mathrm{N}\,\mathrm{m}$ · b) $6.8\,\mathrm{N}\,\mathrm{m}$
+a) $14\ \mathrm{N}\,\mathrm{m}$ · b) $6.8\ \mathrm{N}\,\mathrm{m}$
 :::
 
 :::
