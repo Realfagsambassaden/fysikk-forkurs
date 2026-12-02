@@ -39,7 +39,7 @@ Om du lurer på hvorfor jeg skrev *absolutt* temperatur, så er det fordi vi ben
 
 ::: {.graa}
 
-$\displaystyle T = 0\,\mathrm{K} = -273.15\,^\circ\mathrm{C}$
+$\displaystyle T = 0\ \mathrm{K} = -273.15\ ^\circ\mathrm{C}$
 
 :::
 
@@ -49,7 +49,7 @@ Sammenhengen mellom temperatur og energien til ett molekyl i gassen kan utledes 
 
 ::: {.callout-note title="Definisjon: Gjennomsnittlig kinetisk energi"}
 
-Den gjennomsnittlige kinetiske energien knyttet til translasjon er for hvert molekyl i en gass gitt ved $$\bar{E}_\text{K} = \frac{3}{2}\,\mathrm{k_B} T,$$ hvor $\mathrm{k_B} = 1.38\cdot 10^{-23}\,\mathrm{J}\,\mathrm{K}^{-1}$ er Boltzmanns konstant, og $T$ er den absolutte temperaturen i kelvin.
+Den gjennomsnittlige kinetiske energien knyttet til translasjon er for hvert molekyl i en gass gitt ved $$\bar{E}_\text{K} = \frac{3}{2}\,\mathrm{k_B} T,$$ hvor $\mathrm{k_B} = 1.38\cdot 10^{-23}\ \mathrm{J}\,\mathrm{K}^{-1}$ er Boltzmanns konstant, og $T$ er den absolutte temperaturen i kelvin.
 
 :::
 
@@ -64,21 +64,21 @@ Temperatur er *ikke* en egenskap ved ett enkelt molekyl — det er et statistisk
 ::: {.eksempel}
 [Eksempel: Gjennomsnittlig energi til et heliumatom]{.eks-tittel}
 
-Heliumgass holdes ved romtemperatur $T = 293\,\mathrm{K}$. Finn den gjennomsnittlige translasjonsenergien til ett He-atom.
+Heliumgass holdes ved romtemperatur $T = 293\ \mathrm{K}$. Finn den gjennomsnittlige translasjonsenergien til ett He-atom.
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
 $$\bar{E}_\text{K} = \frac{3}{2}\,\mathrm{k_B} T
-            = \frac{3}{2} \cdot 1.38\cdot 10^{-23}\,\mathrm{J}\,\mathrm{K}^{-1} \cdot 293\,\mathrm{K}
-            = \underline{\underline{6.07\cdot 10^{-21}\,\mathrm{J}}}$$ Selv om dette er svært lite, beveger et heliumatom seg ved romtemperatur med en typisk fart på rundt $1350\,\mathrm{m}\,\mathrm{s}^{-1}$ — raskere enn lyden!
+            = \frac{3}{2} \cdot 1.38\cdot 10^{-23}\ \mathrm{J}\,\mathrm{K}^{-1} \cdot 293\ \mathrm{K}
+            = \underline{\underline{6.07\cdot 10^{-21}\ \mathrm{J}}}$$ Selv om dette er svært lite, beveger et heliumatom seg ved romtemperatur med en typisk fart på rundt $1.35\cdot 10^{3}\ \mathrm{m}\,\mathrm{s}^{-1}$ — raskere enn lyden!
 
 :::
 
 ::: {.callout-important title="Merk: Celsius, kelvin og fahrenheit"}
 
-I hverdagen bruker vi celsius-skalaen. Der fryser vann ved $0\,^\circ$C og koker ved $100\,^\circ$C (ved vanlig lufttrykk). En grad celsius er like stor som én kelvin, men nullpunktet er flyttet: det absolutte nullpunktet ligger ved $-273.15\,^\circ$C. Vi bruker $t$ for temperaturen i celsius og $T$ for den absolutte temperaturen. Da er
+I hverdagen bruker vi celsius-skalaen. Der fryser vann ved $0\ ^\circ$C og koker ved $100\ ^\circ$C (ved vanlig lufttrykk). En grad celsius er like stor som én kelvin, men nullpunktet er flyttet: det absolutte nullpunktet ligger ved $-273.15\ ^\circ$C. Vi bruker $t$ for temperaturen i celsius og $T$ for den absolutte temperaturen. Da er
 
 ::: {.graa}
 
@@ -86,7 +86,7 @@ $\displaystyle T = t + 273.15 \approx t + 273$
 
 :::
 
-der $T$ er i kelvin og $t$ er i grader celsius. Romtemperatur, $20\,^\circ$C, er altså omtrent $293\,\mathrm{K}$.
+der $T$ er i kelvin og $t$ er i grader celsius. Romtemperatur, $20\ ^\circ$C, er altså omtrent $293\ \mathrm{K}$.
 
 Siden gradene er like store, er en temperatur*endring* like stor på begge skalaene: $\Delta T = \Delta t$. Men i formler der selve temperaturen inngår, som $\bar{E}_\text{K} = \tfrac{3}{2}\mathrm{k_B}T$, *må* vi bruke den absolutte temperaturen i kelvin. I USA brukes fahrenheit-skalaen. Sammenhengen med celsius er $t_\text{F} = \tfrac{9}{5}\,t + 32$.
 
@@ -95,20 +95,20 @@ Siden gradene er like store, er en temperatur*endring* like stor på begge skala
 ::: {.eksempel}
 [Eksempel: Dobbelt så stor energi]{.eks-tittel}
 
-En gass har temperaturen $27\,^\circ$C. Vi varmer opp gassen helt til den gjennomsnittlige kinetiske energien til molekylene er dobbelt så stor. Hva er temperaturen da, i kelvin og i celsius?
+En gass har temperaturen $27\ ^\circ$C. Vi varmer opp gassen helt til den gjennomsnittlige kinetiske energien til molekylene er dobbelt så stor. Hva er temperaturen da, i kelvin og i celsius?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Den gjennomsnittlige kinetiske energien er proporsjonal med den absolutte temperaturen, $\bar{E}_\text{K} = \tfrac{3}{2}\mathrm{k_B}T$. Dobbelt så stor energi betyr dobbelt så høy temperatur *i kelvin*. Starttemperaturen er $T_1 = 27 + 273 = 300\,\mathrm{K}$, så $$T_2 = 2\,T_1 = 2\cdot300\,\mathrm{K} = \underline{\underline{600\,\mathrm{K}}} = \underline{\underline{327\,^\circ\mathrm{C}}}$$ Legg merke til at temperaturen i celsius blir mer enn tolv ganger så høy. Det viser hvorfor vi må regne i kelvin.
+Den gjennomsnittlige kinetiske energien er proporsjonal med den absolutte temperaturen, $\bar{E}_\text{K} = \tfrac{3}{2}\mathrm{k_B}T$. Dobbelt så stor energi betyr dobbelt så høy temperatur *i kelvin*. Starttemperaturen er $T_1 = 27 + 273 = 300\ \mathrm{K}$, så $$T_2 = 2\,T_1 = 2\cdot300\ \mathrm{K} = \underline{\underline{600\ \mathrm{K}}} = \underline{\underline{327\ ^\circ\mathrm{C}}}$$ Legg merke til at temperaturen i celsius blir mer enn tolv ganger så høy. Det viser hvorfor vi må regne i kelvin.
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Farten til oksygenmolekyler]{.eks-tittel}
 
-Lufta i et klasserom holder romtemperatur, $20\,^\circ$C. Omtrent hvor fort beveger oksygenmolekylene i lufta seg? Et oksygenmolekyl ($\text{O}_2$) har massen $m = 5.31\cdot 10^{-26}\,\mathrm{kg}$.
+Lufta i et klasserom holder romtemperatur, $20\ ^\circ$C. Omtrent hvor fort beveger oksygenmolekylene i lufta seg? Et oksygenmolekyl ($\text{O}_2$) har massen $m = 5.31\cdot 10^{-26}\ \mathrm{kg}$.
 
 :::
 
@@ -116,9 +116,9 @@ Lufta i et klasserom holder romtemperatur, $20\,^\circ$C. Omtrent hvor fort beve
 
 Oksygenmolekylet består av to atomer, men formelen $\bar{E}_\text{K} = \tfrac{3}{2}\mathrm{k_B}T$ gir også for slike molekyler den gjennomsnittlige kinetiske energien knyttet til translasjon. Det er nettopp den som bestemmer hvor fort molekylene farer rundt.
 
-Først gjør vi om temperaturen til kelvin: $T = 20 + 273 = 293\,\mathrm{K}$. Den gjennomsnittlige kinetiske energien er $$\bar{E}_\text{K} = \frac{3}{2}\,\mathrm{k_B}T = \frac{3}{2}\cdot1.38\cdot 10^{-23}\,\mathrm{J}\,\mathrm{K}^{-1}\cdot293\,\mathrm{K} = 6.07\cdot 10^{-21}\,\mathrm{J}$$ Kinetisk energi er $E_\text{K} = \tfrac{1}{2}mv^2$. Vi setter $\tfrac{1}{2}mv^2 = \bar{E}_\text{K}$ og løser for $v$: $$v = \sqrt{\frac{2\bar{E}_\text{K}}{m}} = \sqrt{\frac{2\cdot6.07\cdot 10^{-21}\,\mathrm{J}}{5.31\cdot 10^{-26}\,\mathrm{kg}}} = \underline{\underline{478\,\mathrm{m}\,\mathrm{s}^{-1}}}$$ Det er omtrent $1700\,\mathrm{km}\,\mathrm{h}^{-1}$, raskere enn lyden i luft (omtrent $340\,\mathrm{m}\,\mathrm{s}^{-1}$)! Molekylene kommer likevel ikke langt av gangen, fordi de hele tiden kolliderer med andre molekyler.
+Først gjør vi om temperaturen til kelvin: $T = 20 + 273 = 293\ \mathrm{K}$. Den gjennomsnittlige kinetiske energien er $$\bar{E}_\text{K} = \frac{3}{2}\,\mathrm{k_B}T = \frac{3}{2}\cdot1.38\cdot 10^{-23}\ \mathrm{J}\,\mathrm{K}^{-1}\cdot293\ \mathrm{K} = 6.07\cdot 10^{-21}\ \mathrm{J}$$ Kinetisk energi er $E_\text{K} = \tfrac{1}{2}mv^2$. Vi setter $\tfrac{1}{2}mv^2 = \bar{E}_\text{K}$ og løser for $v$: $$v = \sqrt{\frac{2\bar{E}_\text{K}}{m}} = \sqrt{\frac{2\cdot6.07\cdot 10^{-21}\ \mathrm{J}}{5.31\cdot 10^{-26}\ \mathrm{kg}}} = \underline{\underline{478\ \mathrm{m}\,\mathrm{s}^{-1}}}$$ Det er omtrent $1.7\cdot 10^{3}\ \mathrm{km}\,\mathrm{h}^{-1}$, raskere enn lyden i luft (omtrent $340\ \mathrm{m}\,\mathrm{s}^{-1}$)! Molekylene kommer likevel ikke langt av gangen, fordi de hele tiden kolliderer med andre molekyler.
 
-*Merk:* Molekylene har ulik fart, og farten vi har regnet ut, er en *typisk* fart for molekylene. (Den kalles rms-farten og er kvadratroten av gjennomsnittet av $v^2$. Den vanlige gjennomsnittsfarten er litt mindre, omtrent $440\,\mathrm{m}\,\mathrm{s}^{-1}$.) Vi snakker om *fart*, ikke hastighet: molekylene beveger seg i alle retninger, så i gjennomsnitt er hastigheten, som har retning, lik null.
+*Merk:* Molekylene har ulik fart, og farten vi har regnet ut, er en *typisk* fart for molekylene. (Den kalles rms-farten og er kvadratroten av gjennomsnittet av $v^2$. Den vanlige gjennomsnittsfarten er litt mindre, omtrent $440\ \mathrm{m}\,\mathrm{s}^{-1}$.) Vi snakker om *fart*, ikke hastighet: molekylene beveger seg i alle retninger, så i gjennomsnitt er hastigheten, som har retning, lik null.
 
 :::
 
@@ -127,20 +127,20 @@ Først gjør vi om temperaturen til kelvin: $T = 20 + 273 = 293\,\mathrm{K}$. De
 
 Gjør om temperaturene i a)–d).
 
-a)  Normal kroppstemperatur, $37\,^\circ$C, til kelvin.
+a)  Normal kroppstemperatur, $37\ ^\circ$C, til kelvin.
 
-b)  Kokepunktet til flytende nitrogen, $77\,\mathrm{K}$, til celsius.
+b)  Kokepunktet til flytende nitrogen, $77\ \mathrm{K}$, til celsius.
 
-c)  Temperaturen på overflaten av sola, $5.8\cdot 10^{3}\,\mathrm{K}$, til celsius.
+c)  Temperaturen på overflaten av sola, $5.8\cdot 10^{3}\ \mathrm{K}$, til celsius.
 
-d)  En amerikansk værmelding lover $50\,^\circ$F. Hva er det i celsius?
+d)  En amerikansk værmelding lover $50\ ^\circ$F. Hva er det i celsius?
 
-e)  En morgen er det $-5\,^\circ$C, og om ettermiddagen er det $15\,^\circ$C. Hvor stor er temperaturendringen $\Delta T$ i kelvin?
+e)  En morgen er det $-5\ ^\circ$C, og om ettermiddagen er det $15\ ^\circ$C. Hvor stor er temperaturendringen $\Delta T$ i kelvin?
 
 f)  Ved hvilken temperatur viser en celsius-skala og en fahrenheit-skala det samme tallet?
 
 ::: {.fasit}
-a) $310\,\mathrm{K}$ · b) $-196\,^\circ\mathrm{C}$ · c) $5.5\cdot 10^3\,^\circ\mathrm{C}$ · d) $10\,^\circ\mathrm{C}$ · e) $20\,\mathrm{K}$ · f) $-40$
+a) $310\ \mathrm{K}$ · b) $-196\ ^\circ\mathrm{C}$ · c) $5.5\cdot 10^3\ ^\circ\mathrm{C}$ · d) $10\ ^\circ\mathrm{C}$ · e) $20\ \mathrm{K}$ · f) $-40$
 :::
 
 :::
@@ -148,7 +148,7 @@ a) $310\,\mathrm{K}$ · b) $-196\,^\circ\mathrm{C}$ · c) $5.5\cdot 10^3\,^\circ
 ::: {.oppgave tittel="Dobbelt så varmt?"}
 [Dobbelt så varmt?]{.oppg-tittel}
 
-En dag stiger temperaturen fra $10\,^\circ$C til $20\,^\circ$C. Hvor mange ganger større har den gjennomsnittlige kinetiske energien til luftmolekylene blitt?
+En dag stiger temperaturen fra $10\ ^\circ$C til $20\ ^\circ$C. Hvor mange ganger større har den gjennomsnittlige kinetiske energien til luftmolekylene blitt?
 
 ::: {.fasit}
 $1.04$
@@ -159,14 +159,14 @@ $1.04$
 ::: {.oppgave tittel="Oksygenmolekyler"}
 [Oksygenmolekyler]{.oppg-tittel}
 
-a)  Finn den gjennomsnittlige kinetiske energien til et oksygenmolekyl ved $0\,^\circ$C.
+a)  Finn den gjennomsnittlige kinetiske energien til et oksygenmolekyl ved $0\ ^\circ$C.
 
-b)  Finn den gjennomsnittlige kinetiske energien ved $100\,^\circ$C.
+b)  Finn den gjennomsnittlige kinetiske energien ved $100\ ^\circ$C.
 
-c)  Hvor mange prosent større er energien ved $100\,^\circ$C enn ved $0\,^\circ$C?
+c)  Hvor mange prosent større er energien ved $100\ ^\circ$C enn ved $0\ ^\circ$C?
 
 ::: {.fasit}
-a) $5.65\cdot 10^{-21}\,\mathrm{J}$ · b) $7.72\cdot 10^{-21}\,\mathrm{J}$
+a) $5.65\cdot 10^{-21}\ \mathrm{J}$ · b) $7.72\cdot 10^{-21}\ \mathrm{J}$ · c) $36.6\ \%$
 :::
 
 :::
@@ -174,7 +174,7 @@ a) $5.65\cdot 10^{-21}\,\mathrm{J}$ · b) $7.72\cdot 10^{-21}\,\mathrm{J}$
 ::: {.oppgave tittel="Helium og oksygen"}
 [Helium og oksygen]{.oppg-tittel}
 
-En beholder inneholder en blanding av heliumgass og oksygengass med temperatur $300\,\mathrm{K}$. Massen til et heliumatom er $6.64\cdot 10^{-27}\,\mathrm{kg}$, og massen til et oksygenmolekyl er $5.31\cdot 10^{-26}\,\mathrm{kg}$.
+En beholder inneholder en blanding av heliumgass og oksygengass med temperatur $300\ \mathrm{K}$. Massen til et heliumatom er $6.64\cdot 10^{-27}\ \mathrm{kg}$, og massen til et oksygenmolekyl er $5.31\cdot 10^{-26}\ \mathrm{kg}$.
 
 a)  Hvilken av de to har størst gjennomsnittlig kinetisk energi?
 
@@ -183,10 +183,12 @@ b)  Bruk $\bar{E}_\text{K} = \tfrac{1}{2}mv^2$ til å finne en typisk fart for h
 c)  Hvor mange ganger raskere beveger heliumatomene seg?
 
 ::: {.fasit}
-b) $1.37\cdot 10^{3}\,\mathrm{m}\,\mathrm{s}^{-1}$ · b) $484\,\mathrm{m}\,\mathrm{s}^{-1}$ · c) $2.83$
+a) like stor · b) helium $1.37\cdot 10^{3}\ \mathrm{m}\,\mathrm{s}^{-1}$, oksygen $484\ \mathrm{m}\,\mathrm{s}^{-1}$ · c) $2.83$
 :::
 
 :::
+
+<!-- tillegg: Claude: notasjon v3 (1350 og 1700 i standardform, fasit i «Helium og oksygen» og «Oksygenmolekyler» fullført) -->
 
 ## Varme
 
@@ -205,7 +207,7 @@ Varme kan overføres på tre måter: ved *varmeledning* gjennom direkte kontakt 
 ::: {.eksempel}
 [Eksempel: Liten og stor kjele]{.eks-tittel}
 
-En liten kjele med $1.0\,\mathrm{L}$ vann og en stor kjele med $5.0\,\mathrm{L}$ vann har begge temperaturen $60\,^\circ$C. Kjelene settes på kjøkkenbenken, der det er $20\,^\circ$C.
+En liten kjele med $1.0\ \mathrm{L}$ vann og en stor kjele med $5.0\ \mathrm{L}$ vann har begge temperaturen $60\ ^\circ$C. Kjelene settes på kjøkkenbenken, der det er $20\ ^\circ$C.
 
 a)  Hvilken av kjelene har høyest temperatur? Hvilken har mest indre energi?
 
@@ -213,7 +215,7 @@ b)  Hvilken av kjelene avgir mest varme til omgivelsene før den har kjølt seg 
 
 c)  Vi blander vannet fra de to kjelene sammen. Hva blir temperaturen?
 
-d)  Hva forventer du at temperaturen ville blitt dersom vi hadde blandet $1.0\,\mathrm{L}$ vann ved $60\,^\circ$C med $1.0\,\mathrm{L}$ vann ved $20\,^\circ$C?
+d)  Hva forventer du at temperaturen ville blitt dersom vi hadde blandet $1.0\ \mathrm{L}$ vann ved $60\ ^\circ$C med $1.0\ \mathrm{L}$ vann ved $20\ ^\circ$C?
 
 :::
 
@@ -223,9 +225,9 @@ d)  Hva forventer du at temperaturen ville blitt dersom vi hadde blandet $1.0\,\
 
 **b)** Begge kjelene kjøles ned like mange grader, men i den store kjelen er det fem ganger så mye vann som skal kjøles ned. Den store kjelen avgir derfor **fem ganger så mye varme** som den lille.
 
-**c)** Vannet har samme temperatur før vi blander det sammen, og da går det ingen varme mellom det. Temperaturen forblir **$60\,^\circ$C**. Temperatur er ikke noe vi «legger sammen». Det er den indre energien som legges sammen.
+**c)** Vannet har samme temperatur før vi blander det sammen, og da går det ingen varme mellom det. Temperaturen forblir **$60\ ^\circ$C**. Temperatur er ikke noe vi «legger sammen». Det er den indre energien som legges sammen.
 
-**d)** Dersom vi hadde blandet $1.0\,\mathrm{L}$ vann ved $60\,^\circ$C med $1.0\,\mathrm{L}$ vann ved $20\,^\circ$C, ville temperaturen jevnet seg ut og blitt gjennomsnittet av disse; altså **$40\,^\circ$C**.
+**d)** Dersom vi hadde blandet $1.0\ \mathrm{L}$ vann ved $60\ ^\circ$C med $1.0\ \mathrm{L}$ vann ved $20\ ^\circ$C, ville temperaturen jevnet seg ut og blitt gjennomsnittet av disse; altså **$40\ ^\circ$C**.
 
 :::
 
