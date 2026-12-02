@@ -91,7 +91,7 @@ T_\text{H} = 540 + 273 = 813\ \mathrm{K}, \qquad T_\text{L} = 20 + 273 = 293\ \m
 $$
 Den største mulige virkningsgraden er
 $$
-\eta_\text{maks} = 1 - \frac{T_\text{L}}{T_\text{H}} = 1 - \frac{293\ \mathrm{K}}{813\ \mathrm{K}} = 0.640 = \underline{\underline{64.0\ \%}}
+\eta_\text{maks} = 1 - \frac{T_\text{L}}{T_\text{H}} = 1 - \frac{293\ \mathrm{K}}{813\ \mathrm{K}} = 0.64 = \underline{\underline{64\ \%}}
 $$
 
 b) Vi løser $\eta = W/Q_\text{H}$ med hensyn på $Q_\text{H}$:
@@ -105,6 +105,8 @@ $$
 Mer enn halvparten av energien i brenslet går altså til å varme opp elva, selv i et godt kraftverk.
 :::
 :::
+
+<!-- tillegg: Claude: notasjon v3 (gjeldende siffer: 64 %, 7.50 kJ og 15.0 %, 33 %, 31 kr) -->
 
 ## Varmepumper og kjøleskap
 
@@ -213,7 +215,7 @@ plt.show()
 En gammel dampmaskin tar inn $50.0\ \mathrm{kJ}$ varme fra kjelen og gir fra seg $42.5\ \mathrm{kJ}$ varme til lufta. a) Hvor mye arbeid gjør maskinen? b) Finn virkningsgraden.
 
 ::: {.fasit}
-a) $7.5\ \mathrm{kJ}$ · b) $0.15 = 15\ \%$
+a) $7.50\ \mathrm{kJ}$ · b) $0.150 = 15.0\ \%$
 :::
 :::
 
@@ -229,7 +231,7 @@ a) $200\ \mathrm{kJ}$ · b) $3.00$
 Et kraftverk bruker varmt vann fra dypt nede i jorda. Vannet har temperaturen $150\ ^\circ\mathrm{C}$, og kraftverket kjøles med luft på $10\ ^\circ\mathrm{C}$. a) Hva er den største mulige virkningsgraden? b) Hvorfor er virkningsgraden mye lavere enn for et kullkraftverk med damp på over $500\ ^\circ\mathrm{C}$?
 
 ::: {.fasit}
-$33.1\ \%$
+$33\ \%$
 :::
 :::
 
@@ -250,7 +252,7 @@ Et rotete rom blir ikke ryddig av seg selv, men du kan rydde det. Betyr det at d
 Et hus trenger $30.0\ \mathrm{kWh}$ varme et vinterdøgn. Strømmen koster $1.50$ kroner per kilowattime. a) Hvor mye strøm går med hvis huset varmes med panelovner? b) Hvor mye strøm går med med en varmepumpe som har effektfaktoren $3.2$? c) Hvor mye sparer varmepumpen i kroner det døgnet? d) Ute er det $-10\ ^\circ\mathrm{C}$ og inne $20\ ^\circ\mathrm{C}$. Hva er den største mulige effektfaktoren, og hvorfor er den virkelige mye lavere?
 
 ::: {.fasit}
-a) $30.0\ \mathrm{kWh}$ · b) $9.4\ \mathrm{kWh}$ · c) $30.9\ \text{kr}$ · d) $9.8$
+a) $30.0\ \mathrm{kWh}$ · b) $9.4\ \mathrm{kWh}$ · c) $31\ \text{kr}$ · d) $9.8$
 :::
 :::
 

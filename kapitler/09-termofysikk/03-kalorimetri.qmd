@@ -17,13 +17,13 @@ Kalorimetri er den kvantitative beskrivelsen av varme — vi beregner nøyaktig 
 
 ::: {.callout-note title="Definisjon: Spesifikk varmekapasitet"}
 
-Varmen som trengs for å endre temperaturen til et legeme med masse $m$ med $\Delta T$: $$Q = c \cdot m \cdot \Delta T$$ der $c$ er den *spesifikke varmekapasiteten* med enhet $\mathrm{kJ}\,\mathrm{(}^{-1}\,\mathrm{kg}\,\mathrm{K}\,\mathrm{)}$.
+Varmen som trengs for å endre temperaturen til et legeme med masse $m$ med $\Delta T$: $$Q = c \cdot m \cdot \Delta T$$ der $c$ er den *spesifikke varmekapasiteten* med enhet $\mathrm{kJ/(kg\,K)}$.
 
 *Merk:* $\Delta T$ er den samme i Celsius og Kelvin: $\Delta T[\mathrm{K}] = \Delta T[{}^{\circ}\mathrm{C}]$.
 
 :::
 
-| **Stoff**     | $c$ / $\mathrm{kJ/(kg}\,\mathrm{,K)}$ |
+| **Stoff**     | $c$ / $\mathrm{kJ/(kg\,K)}$ |
 |:--------------|:-------------------------------------:|
 | Bly           |                 0.13                  |
 | Sølv          |                 0.24                  |
@@ -80,92 +80,94 @@ Når et stoff størkner, avgis like mye varme som det trengs for å smelte det. 
 | Nitrogen | $-196$ | 199 |
 | Oksygen | $-183$ | 213 |
 | Etanol | 78 | 855 |
-| **Vann** | **100** | **2 259** |
+| **Vann** | **100** | **2259** |
 | Kvikksølv | 357 | 295 |
 | Bly | 1749 | 860 |
-| Sølv | 2162 | 2 360 |
-| Aluminium | 2519 | 10 500 |
-| Kobber | 2562 | 4 730 |
+| Sølv | 2162 | 2360 |
+| Aluminium | 2519 | $1.05\cdot10^{4}$ |
+| Kobber | 2562 | 4730 |
 :::
+
+<!-- tillegg: Claude: notasjon v3 (enheten kJ/(kg K) rettet, ingen tusenskille i tabellen) -->
 
 ::: {.eksempel}
 [Eksempel: Fordampe vann]{.eks-tittel}
 
-Hvor mye energi kreves for å fordampe $2.0\,\mathrm{L}$ vann fra $100\,^\circ$C (væske) til $100\,^\circ$C (damp)?
+Hvor mye energi kreves for å fordampe $2.0\ \mathrm{L}$ vann fra $100\ ^\circ$C (væske) til $100\ ^\circ$C (damp)?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Massen: $m = \rho V = 1.0\,\mathrm{kg/L}\cdot2.0\,\mathrm{L} = 2.0\,\mathrm{kg}$.
+Massen: $m = \rho V = 1.0\ \mathrm{kg/L}\cdot2.0\ \mathrm{L} = 2.0\ \mathrm{kg}$.
 
 Siden temperaturen er konstant (faseovergang): $$Q = \ell_{\text{fordamp}} \cdot m
-    = 2259\,\mathrm{kJ/kg} \cdot 2.0\,\mathrm{kg}
-    = 4518\,\mathrm{kJ} \approx \underline{\underline{4.5\,\mathrm{MJ}}}$$ *Til sammenlikning:* denne energien tilsvarer å løfte de $2.0\,\mathrm{kg}$ til en høyde $h = Q/(m\mathrm{g}) = 4.518\!\cdot\!10^6/(2.0\cdot 9.81) \approx 2.3\cdot 10^{5}\,\mathrm{m}$ — over 200 km opp i luften!
+    = 2259\ \mathrm{kJ/kg} \cdot 2.0\ \mathrm{kg}
+    = 4518\ \mathrm{kJ} \approx \underline{\underline{4.5\ \mathrm{MJ}}}$$ *Til sammenlikning:* denne energien tilsvarer å løfte de $2.0\ \mathrm{kg}$ til en høyde $h = Q/(m\mathrm{g}) = 4.518\!\cdot\!10^6/(2.0\cdot 9.81) \approx 2.3\cdot 10^{5}\ \mathrm{m}$ — over 200 km opp i luften!
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Avkjøling av glass]{.eks-tittel}
 
-Et legeme av glass med masse $m = 10\,\mathrm{kg}$ avkjøles fra $35\,^\circ$C til $-15\,^\circ$C. Hvor mye energi avgir glasset som varme?
+Et legeme av glass med masse $m = 10\ \mathrm{kg}$ avkjøles fra $35\ ^\circ$C til $-15\ ^\circ$C. Hvor mye energi avgir glasset som varme?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-$c_{\text{glass}} = 0.84\,\mathrm{kJ/(kg}\,\mathrm{,K)}$, $\Delta T = -15 - 35 = -50\,\mathrm{K}$. $$Q = c \cdot m \cdot \Delta T
-    = 0.84\,\mathrm{kJ/(kg}\,\mathrm{,K)} \cdot 10\,\mathrm{kg} \cdot (-50\,\mathrm{K})
-    = -420\,\mathrm{kJ} \approx \underline{\underline{-4.2\cdot 10^{2}\,\mathrm{kJ}}}$$ Det negative fortegnet bekrefter at glasset *avgir* omtrent $4.2\cdot 10^{2}\,\mathrm{kJ}$ til omgivelsene.
+$c_{\text{glass}} = 0.84\ \mathrm{kJ/(kg\,K)}$, $\Delta T = -15 - 35 = -50\ \mathrm{K}$. $$Q = c \cdot m \cdot \Delta T
+    = 0.84\ \mathrm{kJ/(kg\,K)} \cdot 10\ \mathrm{kg} \cdot (-50\ \mathrm{K})
+    = -420\ \mathrm{kJ} \approx \underline{\underline{-4.2\cdot 10^{2}\ \mathrm{kJ}}}$$ Det negative fortegnet bekrefter at glasset *avgir* omtrent $4.2\cdot 10^{2}\ \mathrm{kJ}$ til omgivelsene.
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Varmekapasitet til en termosflaske]{.eks-tittel}
 
-Det trengs $180\,\mathrm{J}$ for å øke temperaturen i en termosflaske med $\Delta T = 5.0\,\mathrm{K}$. Hva er varmekapasiteten til flaska?
+Det trengs $180\ \mathrm{J}$ for å øke temperaturen i en termosflaske med $\Delta T = 5.0\ \mathrm{K}$. Hva er varmekapasiteten til flaska?
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-$$Q = C\cdot\Delta T \implies C = \frac{Q}{\Delta T} = \frac{180\,\mathrm{J}}{5.0\,\mathrm{K}}
-    = \underline{\underline{36\,\mathrm{J}\,\mathrm{K}^{-1}}}$$
+$$Q = C\cdot\Delta T \implies C = \frac{Q}{\Delta T} = \frac{180\ \mathrm{J}}{5.0\ \mathrm{K}}
+    = \underline{\underline{36\ \mathrm{J}\,\mathrm{K}^{-1}}}$$
 
 :::
 
 ::: {.eksempel}
 [Eksempel: Kalorimeter — spesifikk varmekapasitet]{.eks-tittel}
 
-En ukjent væske med masse $m_v = 200\,\mathrm{g}$ legges i en termosflaske med varmekapasitet $C_{\text{termos}} = 50\,\mathrm{J}\,\mathrm{K}^{-1}$. Tilsammen $7.00\,\mathrm{kJ}$ tilføres, og temperaturen stiger fra $15.2\,^\circ$C til $28.0\,^\circ$C. Finn den spesifikke varmekapasiteten $c_v$ til væska.
+En ukjent væske med masse $m_v = 200\ \mathrm{g}$ legges i en termosflaske med varmekapasitet $C_{\text{termos}} = 50\ \mathrm{J}\,\mathrm{K}^{-1}$. Tilsammen $7.00\ \mathrm{kJ}$ tilføres, og temperaturen stiger fra $15.2\ ^\circ$C til $28.0\ ^\circ$C. Finn den spesifikke varmekapasiteten $c_v$ til væska.
 
 :::
 
 ::: {.callout-note .svar collapse="true" title="Vis løsning"}
 
-Temperaturendring: $\Delta T = 28.0 - 15.2 = 12.8\,\mathrm{K}$.
+Temperaturendring: $\Delta T = 28.0 - 15.2 = 12.8\ \mathrm{K}$.
 
 All tilført energi $E$ fordeles mellom væsken og termosen: $$E = Q_v + Q_{\text{termos}} = c_v m_v \Delta T + C_{\text{termos}} \Delta T$$ $$\implies c_v = \frac{E - C_{\text{termos}}\,\Delta T}{m_v\,\Delta T}
-    = \frac{7000\,\mathrm{J} - 50\,\mathrm{J}\,\mathrm{K}^{-1}\cdot12.8\,\mathrm{K}}
-           {0.200\,\mathrm{kg}\cdot12.8\,\mathrm{K}}
+    = \frac{7000\ \mathrm{J} - 50\ \mathrm{J}\,\mathrm{K}^{-1}\cdot12.8\ \mathrm{K}}
+           {0.200\ \mathrm{kg}\cdot12.8\ \mathrm{K}}
     = \frac{7000 - 640}{2.56}
-    \approx \underline{\underline{2.5\,\mathrm{kJ}\,\mathrm{(}^{-1}\,\mathrm{kg}\,\mathrm{K}\,\mathrm{)}}}$$
+    \approx \underline{\underline{2.5\ \mathrm{kJ/(kg\,K)}}}$$
 
 :::
 
 ::: {.oppgave tittel="Cola og is"}
 [Cola og is]{.oppg-tittel}
 
-En boks cola ($m_\text{c} = 350\,\mathrm{g}$) har romtemperatur, $t_\text{c} = 20\,^\circ$C. Du legger i $m_\text{is} = 20\,\mathrm{g}$ is med temperatur $t_\text{is} = -5.0\,^\circ$C. Anta at cola oppfører seg termisk som vann, og at det ikke utveksles varme med omgivelsene.
+En boks cola ($m_\text{c} = 350\ \mathrm{g}$) har romtemperatur, $t_\text{c} = 20\ ^\circ$C. Du legger i $m_\text{is} = 20\ \mathrm{g}$ is med temperatur $t_\text{is} = -5.0\ ^\circ$C. Anta at cola oppfører seg termisk som vann, og at det ikke utveksles varme med omgivelsene.
 
-a)  Beregn energien som trengs for å varme opp isen til $0\,^\circ$C og smelte den.
+a)  Beregn energien som trengs for å varme opp isen til $0\ ^\circ$C og smelte den.
 
 b)  Finn slutt-temperaturen $t_\text{f}$ i blandingen.
 
-*(Spesifikk varmekapasitet: $c_\text{vann} = c_\text{cola} = 4.2\,\mathrm{kJ/(kg}\,\mathrm{,K)}$, $c_\text{is} = 2.1\,\mathrm{kJ/(kg}\,\mathrm{,K)}$. Spesifikk smeltevarme: $\ell_\text{smelte} = 334\,\mathrm{kJ/kg}$.)*
+*(Spesifikk varmekapasitet: $c_\text{vann} = c_\text{cola} = 4.2\ \mathrm{kJ/(kg\,K)}$, $c_\text{is} = 2.1\ \mathrm{kJ/(kg\,K)}$. Spesifikk smeltevarme: $\ell_\text{smelte} = 334\ \mathrm{kJ/kg}$.)*
 
 ::: {.fasit}
-a) $6.9\,\mathrm{kJ}$ · b) $14\,{}^{\circ}\mathrm{C}$
+a) $6.9\ \mathrm{kJ}$ · b) $14\ {}^{\circ}\mathrm{C}$
 :::
 
 :::
@@ -173,16 +175,16 @@ a) $6.9\,\mathrm{kJ}$ · b) $14\,{}^{\circ}\mathrm{C}$
 ::: {.oppgave tittel="Vannkoker"}
 [Vannkoker]{.oppg-tittel}
 
-En vannkoker har effekten $P = 2.0\,\mathrm{kW}$. Du fyller den med $1.5\,\mathrm{L}$ vann med temperatur $12\,^\circ$C. Anta at all energien fra vannkokeren går til vannet.
+En vannkoker har effekten $P = 2.0\ \mathrm{kW}$. Du fyller den med $1.5\ \mathrm{L}$ vann med temperatur $12\ ^\circ$C. Anta at all energien fra vannkokeren går til vannet.
 
-a)  Hvor mye energi trengs for å varme opp vannet til $100\,^\circ$C?
+a)  Hvor mye energi trengs for å varme opp vannet til $100\ ^\circ$C?
 
 b)  Hvor lang tid tar det før vannet koker?
 
-c)  Vannkokeren slår seg ikke av, og koker bort $0.20\,\mathrm{kg}$ vann før du slår den av. Hvor lenge sto den på etter at vannet begynte å koke?
+c)  Vannkokeren slår seg ikke av, og koker bort $0.20\ \mathrm{kg}$ vann før du slår den av. Hvor lenge sto den på etter at vannet begynte å koke?
 
 ::: {.fasit}
-a) $5.5\cdot 10^{2}\,\mathrm{kJ}$ · b) $2.8\cdot 10^{2}\,\mathrm{s}$ · c) $2.3\cdot 10^{2}\,\mathrm{s}$
+a) $5.5\cdot 10^{2}\ \mathrm{kJ}$ · b) $2.8\cdot 10^{2}\ \mathrm{s}$ · c) $2.3\cdot 10^{2}\ \mathrm{s}$
 :::
 
 :::
